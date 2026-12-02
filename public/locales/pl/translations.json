@@ -82,13 +82,6 @@
       "support": "Wesprzyj nas →"
     },
     "viewOnGithub": "Zobacz na GitHub",
-    "fortniteBanner": {
-      "eyebrow": "NOWE",
-      "title": "Fortnite na Linuksie (beta)",
-      "body": "Epic włączył Easy Anti-Cheat dla Linuksa w Fortnite. Fortnite działa w Heroic przez Proton na systemach spełniających wymagania Epica: Secure Boot (z kluczami twojej dystrybucji), TPM 2.0 i włączone IOMMU.",
-      "caveat": "Steam Deck i SteamOS nie są jeszcze obsługiwane w Fortnite.",
-      "cta": "Przeczytaj przewodnik Epica po konfiguracji Linuksa"
-    },
     "highlights": {
       "privacy": {
         "title": "Prywatność przede wszystkim",

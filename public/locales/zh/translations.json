@@ -82,13 +82,6 @@
       "support": "支持我们 →"
     },
     "viewOnGithub": "在 GitHub 上查看",
-    "fortniteBanner": {
-      "eyebrow": "新",
-      "title": "Linux上的Fortnite(beta)",
-      "body": "Epic 已在 Fortnite 中为 Linux 启用 Easy Anti-Cheat。在满足 Epic 要求的系统上，Fortnite 可通过 Proton 在 Heroic 中运行：Secure Boot（使用您发行版的密钥）、TPM 2.0 和启用 IOMMU。",
-      "caveat": "Steam Deck 和 SteamOS 目前尚不支持 Fortnite。",
-      "cta": "阅读 Epic 的 Linux 设置指南"
-    },
     "highlights": {
       "privacy": {
         "title": "隐私至上",

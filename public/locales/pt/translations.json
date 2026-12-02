@@ -82,13 +82,6 @@
       "support": "Apoie-nos →"
     },
     "viewOnGithub": "Ver no GitHub",
-    "fortniteBanner": {
-      "eyebrow": "NOVO",
-      "title": "Fortnite no Linux (beta)",
-      "body": "A Epic habilitou o Easy Anti-Cheat para Linux no Fortnite. O Fortnite roda no Heroic via Proton em sistemas que atendem aos requisitos da Epic: Secure Boot (usando as chaves da sua distro), TPM 2.0 e IOMMU habilitado.",
-      "caveat": "Steam Deck e SteamOS ainda não são suportados no Fortnite.",
-      "cta": "Ler o guia de configuração da Epic para Linux"
-    },
     "highlights": {
       "privacy": {
         "title": "Privacidade em primeiro lugar",

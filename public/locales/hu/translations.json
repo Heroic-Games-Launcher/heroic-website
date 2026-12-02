@@ -82,13 +82,6 @@
       "support": "Támogass minket →"
     },
     "viewOnGithub": "Megtekintés a GitHubon",
-    "fortniteBanner": {
-      "eyebrow": "ÚJ",
-      "title": "Fortnite Linuxon (beta)",
-      "body": "Az Epic engedélyezte az Easy Anti-Cheatet Linuxon a Fortnite-ban. A Fortnite a Heroicban Protonon keresztül fut azokon a rendszereken, amelyek megfelelnek az Epic követelményeinek: Secure Boot (a disztribúciód kulcsaival), TPM 2.0 és bekapcsolt IOMMU.",
-      "caveat": "A Steam Deck és a SteamOS egyelőre nem támogatott a Fortnite-hoz.",
-      "cta": "Epic Linuxos beállítási útmutatójának elolvasása"
-    },
     "highlights": {
       "privacy": {
         "title": "Adatvédelem mindenekelőtt",

@@ -82,13 +82,6 @@
       "support": "支援する →"
     },
     "viewOnGithub": "GitHub で見る",
-    "fortniteBanner": {
-      "eyebrow": "新着",
-      "title": "LinuxでのFortnite(beta)",
-      "body": "EpicはFortniteでLinux向けのEasy Anti-Cheatを有効にしました。Epicの要件を満たすシステムでは、FortniteはProtonを通じてHeroicで動作します：Secure Boot（ディストリのキーを使用）、TPM 2.0、IOMMUが有効であること。",
-      "caveat": "Steam DeckとSteamOSはFortniteではまだサポートされていません。",
-      "cta": "EpicのLinuxセットアップガイドを読む"
-    },
     "highlights": {
       "privacy": {
         "title": "プライバシー第一",

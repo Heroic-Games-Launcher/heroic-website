@@ -7,7 +7,7 @@ import Sponsorship from '../components/Sponsorship'
 import DownloadButton from '../components/DownloadButton'
 import Highlights from '../components/Highlights'
 import SupportCta from '../components/SupportCta'
-import FortniteBanner from '../components/FortniteBanner'
+import FortniteStrip from '../components/FortniteStrip'
 import ScreenshotsCarousel, { Slide } from '../components/ScreenshotsCarousel'
 import Seo, { SITE_URL } from '../components/Seo'
 
@@ -156,7 +156,7 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
         </div>
       </motion.header>
 
-      <FortniteBanner />
+      <FortniteStrip />
 
       <Highlights />
 

@@ -82,13 +82,6 @@
       "support": "Bizi destekleyin →"
     },
     "viewOnGithub": "GitHub'da görüntüle",
-    "fortniteBanner": {
-      "eyebrow": "YENİ",
-      "title": "Linux'ta Fortnite (beta)",
-      "body": "Epic, Fortnite'ta Linux için Easy Anti-Cheat'i etkinleştirdi. Fortnite, Epic'in gereksinimlerini karşılayan sistemlerde Proton aracılığıyla Heroic'te çalışır: Secure Boot (dağıtımınızın anahtarlarıyla), TPM 2.0 ve IOMMU etkin.",
-      "caveat": "Steam Deck ve SteamOS, Fortnite için henüz desteklenmiyor.",
-      "cta": "Epic'in Linux kurulum kılavuzunu okuyun"
-    },
     "highlights": {
       "privacy": {
         "title": "Önce gizlilik",
