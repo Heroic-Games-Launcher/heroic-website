@@ -16,7 +16,7 @@ export default function FortniteBanner() {
       aria-labelledby="fortnite-banner-title"
     >
       <div className={styles.tile} aria-hidden="true">
-        <FontAwesomeIcon icon={faLinux} />
+        <FontAwesomeIcon icon={faLinux} height={22} width={22} />
       </div>
       <div className={styles.content}>
         <p className={styles.eyebrow}>{t('home.fortniteBanner.eyebrow')}</p>
@@ -33,7 +33,12 @@ export default function FortniteBanner() {
         rel="noreferrer"
       >
         <span>{t('home.fortniteBanner.cta')}</span>
-        <FontAwesomeIcon icon={faExternalLink} aria-hidden />
+        <FontAwesomeIcon
+          icon={faExternalLink}
+          height={16}
+          width={16}
+          aria-hidden
+        />
       </a>
     </section>
   )
