@@ -82,6 +82,11 @@
       "support": "Bizi destekleyin →"
     },
     "viewOnGithub": "GitHub'da görüntüle",
+    "fortniteStrip": {
+      "label": "Yeni:",
+      "message": "Artık Fortnite'ı Linux'ta (beta) Heroic'te oynayabilirsiniz.",
+      "action": "Nasıl yapılır"
+    },
     "highlights": {
       "privacy": {
         "title": "Önce gizlilik",

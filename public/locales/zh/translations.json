@@ -82,6 +82,11 @@
       "support": "支持我们 →"
     },
     "viewOnGithub": "在 GitHub 上查看",
+    "fortniteStrip": {
+      "label": "新增：",
+      "message": "现在可以在 Heroic 中于 Linux 上玩 Fortnite（beta）了。",
+      "action": "查看方法"
+    },
     "highlights": {
       "privacy": {
         "title": "隐私至上",

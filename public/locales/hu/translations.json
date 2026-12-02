@@ -82,6 +82,11 @@
       "support": "Támogass minket →"
     },
     "viewOnGithub": "Megtekintés a GitHubon",
+    "fortniteStrip": {
+      "label": "Új:",
+      "message": "Most már játszhatsz Fortnite-tal Linuxon (beta) a Heroicban.",
+      "action": "Így csináld"
+    },
     "highlights": {
       "privacy": {
         "title": "Adatvédelem mindenekelőtt",

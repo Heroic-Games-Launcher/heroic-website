@@ -82,6 +82,11 @@
       "support": "支援する →"
     },
     "viewOnGithub": "GitHub で見る",
+    "fortniteStrip": {
+      "label": "新着：",
+      "message": "HeroicでLinux上のFortnite（beta）をプレイできるようになりました。",
+      "action": "方法を見る"
+    },
     "highlights": {
       "privacy": {
         "title": "プライバシー第一",

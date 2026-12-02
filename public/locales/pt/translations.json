@@ -82,6 +82,11 @@
       "support": "Apoie-nos →"
     },
     "viewOnGithub": "Ver no GitHub",
+    "fortniteStrip": {
+      "label": "Novo:",
+      "message": "Agora você pode jogar Fortnite no Linux (beta) no Heroic.",
+      "action": "Veja como"
+    },
     "highlights": {
       "privacy": {
         "title": "Privacidade em primeiro lugar",
