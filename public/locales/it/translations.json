@@ -82,6 +82,13 @@
       "support": "Sostienici →"
     },
     "viewOnGithub": "Visualizza su GitHub",
+    "fortniteBanner": {
+      "eyebrow": "NUOVO",
+      "title": "Fortnite su Linux (beta)",
+      "body": "Epic ha abilitato Easy Anti-Cheat per Linux in Fortnite. Fortnite gira in Heroic tramite Proton sui sistemi che soddisfano i requisiti di Epic: Secure Boot (con le chiavi della tua distro), TPM 2.0 e IOMMU abilitato.",
+      "caveat": "Steam Deck e SteamOS non sono ancora supportati per Fortnite.",
+      "cta": "Leggi la guida di configurazione Linux di Epic"
+    },
     "highlights": {
       "privacy": {
         "title": "Privacy al primo posto",
@@ -367,6 +374,14 @@
           "Crossover è un software commerciale che permette di eseguire applicazioni Windows su Linux e macOS. È sviluppato da CodeWeavers e può essere acquistato dal loro sito web: https://www.codeweavers.com/ .",
           "In Heroic, puoi usare Crossover per eseguire giochi Windows su macOS selezionando la versione \"Crossover\" nelle impostazioni del gioco e anche il nome del bottle (predefinito è HEROIC). Per favore nota che Crossover è un software di terze parti e il suo uso non è ufficialmente supportato da Heroic.",
           "Se decidi di acquistare Crossover, puoi usare il codice coupon LEGENDARY per ottenere uno sconto e supportare lo sviluppo dell'app Legendary, che è usata da Heroic per integrarsi con il Epic Games Store."
+        ]
+      },
+      {
+        "question": "Posso giocare a Fortnite su Linux con Heroic?",
+        "answers": [
+          "Sì, in beta. Epic ha abilitato Easy Anti-Cheat per Linux in Fortnite. Fortnite gira in Heroic tramite Proton sui sistemi che soddisfano i requisiti di Epic: Secure Boot (con le chiavi della tua distro), TPM 2.0 e IOMMU abilitato.",
+          "Steam Deck e SteamOS non sono ancora supportati per Fortnite. Consulta la guida del wiki: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Segui la guida di configurazione di Epic: https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {

@@ -82,6 +82,13 @@
       "support": "Apoie-nos →"
     },
     "viewOnGithub": "Ver no GitHub",
+    "fortniteBanner": {
+      "eyebrow": "NOVO",
+      "title": "Fortnite no Linux (beta)",
+      "body": "A Epic habilitou o Easy Anti-Cheat para Linux no Fortnite. O Fortnite roda no Heroic via Proton em sistemas que atendem aos requisitos da Epic: Secure Boot (usando as chaves da sua distro), TPM 2.0 e IOMMU habilitado.",
+      "caveat": "Steam Deck e SteamOS ainda não são suportados no Fortnite.",
+      "cta": "Ler o guia de configuração da Epic para Linux"
+    },
     "highlights": {
       "privacy": {
         "title": "Privacidade em primeiro lugar",
@@ -377,6 +384,14 @@
           "Crossover é um software comercial que permite executar aplicações Windows no Linux e macOS. É desenvolvido pela CodeWeavers e pode ser comprado no site deles: https://www.codeweavers.com/ .",
           "No Heroic, você pode usar Crossover para executar jogos Windows no macOS selecionando a versão \"Crossover\" nas configurações do jogo e também o nome do bottle (padrão é HEROIC). Por favor note que Crossover é um software de terceiros e seu uso não é suportado oficialmente por Heroic.",
           "Se você decidir comprar Crossover, você pode usar o código de cupom LEGENDARY para obter um desconto e apoiar o desenvolvimento do app Legendary, que é usado pelo Heroic para integrar com o Epic Games Store."
+        ]
+      },
+      {
+        "question": "Posso jogar Fortnite no Linux com o Heroic?",
+        "answers": [
+          "Sim, em beta. A Epic habilitou o Easy Anti-Cheat para Linux no Fortnite. O Fortnite roda no Heroic via Proton em sistemas que atendem aos requisitos da Epic: Secure Boot (usando as chaves da sua distro), TPM 2.0 e IOMMU habilitado.",
+          "Steam Deck e SteamOS ainda não são suportados no Fortnite. Veja o guia na wiki: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Siga o guia de configuração da Epic: https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {

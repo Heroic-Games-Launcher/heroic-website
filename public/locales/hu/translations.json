@@ -82,6 +82,13 @@
       "support": "Támogass minket →"
     },
     "viewOnGithub": "Megtekintés a GitHubon",
+    "fortniteBanner": {
+      "eyebrow": "ÚJ",
+      "title": "Fortnite Linuxon (beta)",
+      "body": "Az Epic engedélyezte az Easy Anti-Cheatet Linuxon a Fortnite-ban. A Fortnite a Heroicban Protonon keresztül fut azokon a rendszereken, amelyek megfelelnek az Epic követelményeinek: Secure Boot (a disztribúciód kulcsaival), TPM 2.0 és bekapcsolt IOMMU.",
+      "caveat": "A Steam Deck és a SteamOS egyelőre nem támogatott a Fortnite-hoz.",
+      "cta": "Epic Linuxos beállítási útmutatójának elolvasása"
+    },
     "highlights": {
       "privacy": {
         "title": "Adatvédelem mindenekelőtt",
@@ -367,6 +374,14 @@
           "A Crossover egy kereskedelmi szoftver, amely lehetővé teszi Windows alkalmazások futtatását Linux-on és macOS-en. A CodeWeavers fejleszti és megvásárolható a weboldalukon: https://www.codeweavers.com/ .",
           "A Heroic-ban Crossover-t használhatsz Windows játékok futtatására macOS-en a játék beállításokban a \"Crossover\" verzió kiválasztásával és a bottle név megadásával (alapértelmezett HEROIC). Kérjük, vedd figyelembe, hogy a Crossover harmadik fél szoftver és használata nem támogatott hivatalosan Heroic által.",
           "Ha úgy döntesz, hogy megvásárolod a Crossover-t, használhatod a LEGENDARY kupon kódot kedvezményért és a Legendary alkalmazás fejlesztésének támogatására, amelyet a Heroic használ az Epic Games Store integrációjához."
+        ]
+      },
+      {
+        "question": "Játszhatok Fortnite-tal Linuxon a Heroiccal?",
+        "answers": [
+          "Igen, bétában. Az Epic engedélyezte az Easy Anti-Cheatet Linuxon a Fortnite-ban. A Fortnite a Heroicban Protonon keresztül fut azokon a rendszereken, amelyek megfelelnek az Epic követelményeinek: Secure Boot (a disztribúciód kulcsaival), TPM 2.0 és bekapcsolt IOMMU.",
+          "A Steam Deck és a SteamOS egyelőre nem támogatott a Fortnite-hoz. Nézd meg a wiki útmutatóját: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Kövesd az Epic beállítási útmutatóját: https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {

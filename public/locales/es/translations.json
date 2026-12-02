@@ -82,6 +82,13 @@
       "support": "Apóyanos →"
     },
     "viewOnGithub": "Ver en GitHub",
+    "fortniteBanner": {
+      "eyebrow": "NUEVO",
+      "title": "Fortnite en Linux (beta)",
+      "body": "Epic ha habilitado Easy Anti-Cheat para Linux en Fortnite. Fortnite funciona en Heroic a través de Proton en sistemas que cumplan los requisitos de Epic: Secure Boot (con las claves de tu distro), TPM 2.0 e IOMMU activado.",
+      "caveat": "Steam Deck y SteamOS todavía no son compatibles con Fortnite.",
+      "cta": "Leer la guía de configuración de Epic para Linux"
+    },
     "highlights": {
       "privacy": {
         "title": "La privacidad primero",
@@ -367,6 +374,14 @@
           "Crossover es un software comercial que permite ejecutar aplicaciones de Windows en Linux y macOS. Es desarrollado por CodeWeavers y puede ser comprado desde su sitio web: https://www.codeweavers.com/ .",
           "En Heroic, puedes usar Crossover para ejecutar juegos de Windows en macOS seleccionando la versión \"Crossover\" en las configuraciones del juego y también el nombre del bottle (por defecto es HEROIC). Por favor nota que Crossover es un software de terceros y su uso no está soportado oficialmente por Heroic.",
           "Si decides comprar Crossover, puedes usar el código de cupón LEGENDARY para obtener un descuento y apoyar el desarrollo de la app Legendary, que es usada por Heroic para integrar con el Epic Games Store."
+        ]
+      },
+      {
+        "question": "¿Puedo jugar a Fortnite en Linux con Heroic?",
+        "answers": [
+          "Sí, en beta. Epic ha habilitado Easy Anti-Cheat para Linux en Fortnite. Fortnite funciona en Heroic a través de Proton en sistemas que cumplan los requisitos de Epic: Secure Boot (con las claves de tu distro), TPM 2.0 e IOMMU activado.",
+          "Steam Deck y SteamOS todavía no son compatibles con Fortnite. Consulta la guía de la wiki: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Sigue la guía de configuración de Epic: https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {

@@ -82,6 +82,13 @@
       "support": "Nous soutenir →"
     },
     "viewOnGithub": "Voir sur GitHub",
+    "fortniteBanner": {
+      "eyebrow": "NOUVEAU",
+      "title": "Fortnite sur Linux (beta)",
+      "body": "Epic a activé Easy Anti-Cheat pour Linux dans Fortnite. Fortnite fonctionne dans Heroic via Proton sur les systèmes qui respectent les prérequis d'Epic : Secure Boot (avec les clés de votre distribution), TPM 2.0 et IOMMU activé.",
+      "caveat": "Steam Deck et SteamOS ne sont pas encore pris en charge pour Fortnite.",
+      "cta": "Lire le guide d'installation Linux d'Epic"
+    },
     "highlights": {
       "privacy": {
         "title": "La confidentialité avant tout",
@@ -367,6 +374,14 @@
           "Crossover est un logiciel commercial qui permet d'exécuter des applications Windows sur Linux et macOS. Il est développé par CodeWeavers et peut être acheté depuis leur site web : https://www.codeweavers.com/ .",
           "Dans Heroic, vous pouvez utiliser Crossover pour exécuter des jeux Windows sur macOS en sélectionnant la version \"Crossover\" dans les paramètres du jeu et aussi le nom du bottle (par défaut est HEROIC). Veuillez noter que Crossover est un logiciel tiers et son utilisation n'est pas officiellement supportée par Heroic.",
           "Si vous décidez d'acheter Crossover, vous pouvez utiliser le code de coupon LEGENDARY pour obtenir une remise et soutenir le développement de l'app Legendary, qui est utilisée par Heroic pour s'intégrer avec le Epic Games Store."
+        ]
+      },
+      {
+        "question": "Puis-je jouer à Fortnite sur Linux avec Heroic ?",
+        "answers": [
+          "Oui, en beta. Epic a activé Easy Anti-Cheat pour Linux dans Fortnite. Fortnite fonctionne dans Heroic via Proton sur les systèmes qui respectent les prérequis d'Epic : Secure Boot (avec les clés de votre distribution), TPM 2.0 et IOMMU activé.",
+          "Steam Deck et SteamOS ne sont pas encore pris en charge pour Fortnite. Consultez le guide du wiki : https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Suivez le guide d'installation d'Epic : https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {

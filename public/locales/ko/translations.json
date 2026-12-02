@@ -82,6 +82,13 @@
       "support": "후원하기 →"
     },
     "viewOnGithub": "GitHub에서 보기",
+    "fortniteBanner": {
+      "eyebrow": "신규",
+      "title": "Linux에서 Fortnite (beta)",
+      "body": "Epic이 Fortnite에서 Linux용 Easy Anti-Cheat를 활성화했습니다. Epic의 요구 사항을 충족하는 시스템에서는 Proton을 통해 Heroic에서 Fortnite가 실행됩니다: Secure Boot(배포판 키 사용), TPM 2.0, IOMMU 활성화.",
+      "caveat": "Steam Deck과 SteamOS는 아직 Fortnite에서 지원되지 않습니다.",
+      "cta": "Epic의 Linux 설정 가이드 읽기"
+    },
     "highlights": {
       "privacy": {
         "title": "개인정보 보호 우선",
@@ -367,6 +374,14 @@
           "Crossover는 Linux 및 macOS에서 Windows 애플리케이션을 실행하기 위한 상업 소프트웨어입니다. CodeWeavers에 의해 개발되며, 그들의 웹사이트에서 구매할 수 있습니다: https://www.codeweavers.com/ .",
           "Heroic에서는 게임 설정에서 \"Crossover\" 버전을 선택하고 bottle 이름도 선택하여 macOS에서 Windows 게임을 실행할 수 있습니다 (기본은 HEROIC). Crossover는 제3자 소프트웨어이며, 그 사용은 Heroic에 의해 공식적으로 지원되지 않음을 유의하세요.",
           "Crossover를 구매하려는 경우, LEGENDARY 쿠폰 코드를 사용하여 할인을 받고, Heroic이 Epic Games Store와 통합하는 데 사용하는 Legendary 앱의 개발을 지원할 수 있습니다."
+        ]
+      },
+      {
+        "question": "Heroic으로 Linux에서 Fortnite를 플레이할 수 있나요?",
+        "answers": [
+          "네, 베타로 가능합니다. Epic이 Fortnite에서 Linux용 Easy Anti-Cheat를 활성화했습니다. Epic의 요구 사항을 충족하는 시스템에서는 Proton을 통해 Heroic에서 Fortnite가 실행됩니다: Secure Boot(배포판 키 사용), TPM 2.0, IOMMU 활성화.",
+          "Steam Deck과 SteamOS는 아직 Fortnite에서 지원되지 않습니다. 위키 가이드를 확인하세요: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
+          "Epic의 설정 가이드를 따르세요: https://www.easy.ac/support/articles#linux-setup"
         ]
       },
       {
