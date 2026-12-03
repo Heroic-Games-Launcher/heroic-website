@@ -33,7 +33,12 @@ const redirects = [
 ]
 
 const checks = [
-  { name: 'home page', path: '/', expect: 200, contains: 'Heroic Games Launcher' },
+  {
+    name: 'home page',
+    path: '/',
+    expect: 200,
+    contains: 'Heroic Games Launcher'
+  },
   { name: 'faq page', path: '/faq', expect: 200 },
   { name: 'downloads page', path: '/downloads', expect: 200 },
   { name: 'donate page', path: '/donate', expect: 200 },
@@ -49,6 +54,17 @@ const checks = [
     expect: 404
   }
 ]
+
+const normalizePath = (path) => (path === '/' ? '/' : path.replace(/\/+$/, ''))
+
+const redirectTarget = (location) => {
+  try {
+    const url = new URL(location, BASE)
+    return { origin: url.origin, path: normalizePath(url.pathname) }
+  } catch {
+    return null
+  }
+}
 
 const get = async (url) => {
   const res = await fetch(url, {
@@ -69,7 +85,9 @@ const run = async () => {
       result = await get(BASE + check.path)
     } catch (error) {
       failed++
-      console.log(`FAIL  ${check.name}\n      ${check.path} -> ${error.message}`)
+      console.log(
+        `FAIL  ${check.name}\n      ${check.path} -> ${error.message}`
+      )
       continue
     }
 
@@ -77,12 +95,19 @@ const run = async () => {
     if (result.status !== check.expect) {
       problems.push(`expected HTTP ${check.expect}, got ${result.status}`)
     }
-    if (check.location && !(result.location || '').endsWith(check.location)) {
-      problems.push(
-        `expected redirect to ${check.location}, got ${
-          result.location || 'none'
-        }`
-      )
+    if (check.location) {
+      const target = redirectTarget(result.location || '')
+      if (
+        !target ||
+        target.origin !== APEX.origin ||
+        target.path !== normalizePath(check.location)
+      ) {
+        problems.push(
+          `expected redirect to ${check.location}, got ${
+            result.location || 'none'
+          }`
+        )
+      }
     }
     if (check.contains && !result.body.includes(check.contains)) {
       problems.push(`response does not contain "${check.contains}"`)
@@ -103,12 +128,18 @@ const run = async () => {
     try {
       const result = await get(`https://www.${APEX.hostname}/faq`)
       const location = result.location || ''
-      if (result.status === 301 && location.startsWith(`https://${APEX.hostname}`)) {
+      let target = null
+      try {
+        target = new URL(location)
+      } catch {
+        target = null
+      }
+      if (result.status === 301 && target?.hostname === APEX.hostname) {
         console.log(`ok    ${name} (www -> ${location})`)
       } else {
         failed++
         console.log(
-          `FAIL  ${name}\n      expected 301 to https://${APEX.hostname}, got ${result.status} ${location}`
+          `FAIL  ${name}\n      expected 301 to ${APEX.hostname}, got ${result.status} ${location}`
         )
       }
     } catch (error) {
