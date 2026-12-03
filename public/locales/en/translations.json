@@ -302,7 +302,7 @@
       {
         "question": "What is Heroic?",
         "answers": [
-          "Heroic is an open source, lightweight games launcher available for Linux, Windows, and macOS, and it also runs great on the Steam Deck. It lets you install and play games from the Epic Games Store, GOG and Amazon Prime Gaming, and it is focused on privacy, using fewer resources, and supporting a range of tools such as Wine, Proton, Crossover, DXVK, and VKD3D."
+          "Heroic is an open source, lightweight games launcher available for Linux, Windows, and macOS, and it also runs great on the Steam Deck. It lets you install and play games from the Epic Games Store, GOG, Amazon Prime Gaming and Zoom Platform (experimental on Linux), and it is focused on privacy, using fewer resources, and supporting a range of tools such as Wine, Proton, Crossover, DXVK, and VKD3D."
         ]
       },
       {
@@ -352,6 +352,7 @@
           "Add games and applications outside of GOG and Epic Games",
           "Support for Steam games",
           "Support for itch.io games",
+          "Support for Zoom Platform games (experimental on Linux)",
           "Planned features for the future include:",
           "Native support for EA games",
           "Native support for Battle.net",
