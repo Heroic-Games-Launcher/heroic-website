@@ -7,7 +7,7 @@ import styles from '../styles/FortniteLinuxPage.module.css'
 const EPIC_GUIDE = 'https://www.easy.ac/support/articles#linux-setup'
 const WIKI =
   'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux'
-const WIKI_FLATPAK = `${WIKI}#flatpak`
+const WIKI_FLATPAK = `${WIKI}#setup`
 const PAGE_URL = `${SITE_URL}/fortnite-linux`
 const PUBLISHED = '2026-12-02'
 
@@ -50,6 +50,7 @@ const articleLd = {
     'Step-by-step: play Fortnite on Linux (beta) with Heroic. Epic enabled Easy Anti-Cheat for Linux, but Steam Deck and SteamOS are not supported yet.',
   datePublished: PUBLISHED,
   dateModified: PUBLISHED,
+  image: `${SITE_URL}/og-image.png`,
   author: { '@type': 'Organization', name: 'Heroic Games Launcher' },
   publisher: {
     '@type': 'Organization',
@@ -123,9 +124,9 @@ const FortniteLinux: NextPage = () => {
             <article>
               <h3>Distro</h3>
               <p>
-                Epic tested Bazzite, CachyOS, Fedora, Nobara, Omarchy and
-                Ubuntu; the guide also covers Debian and Ubuntu. The list can
-                change, so check Epic&apos;s guide before you start.{' '}
+                Epic&apos;s guide covers Bazzite, CachyOS, Fedora and
+                Debian/Ubuntu 26.10 or newer. Other distros may work but are not
+                covered.{' '}
                 <a href={EPIC_GUIDE} target="_blank" rel="noreferrer">
                   Epic&apos;s Linux setup guide
                 </a>
