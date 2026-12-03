@@ -158,7 +158,7 @@
     "subtitle": "Heroic适用于所有主要操作系统。",
     "supportedOS": "支持的OS版本：",
     "osRequirements": {
-      "linux": "Ubuntu 22.04或更新，OpenSuse Tumbleweed，Fedora 37或更新，Arch Linux和衍生（例如Manjaro、Garuda和EndeavourOS）。Heroic将在大多数其他Linux发行版上运行，但可能需要额外的配置和故障排除。它也在SteamOS上受支持，但下载仅通过Discover软件中心可用。",
+      "linux": "Ubuntu（最新 2 个 LTS 版本）、OpenSuse Tumbleweed、Fedora（最新 2 个版本）、Arch Linux 及衍生版（如 Manjaro、Garuda 和 EndeavourOS）。Heroic 可在大多数其他 Linux 发行版上运行，但可能需要额外的配置和故障排除。SteamOS 也受支持，但只能通过 Discover 软件中心下载。",
       "windows": "Windows 10和11",
       "macos": "macOS 14或更新。"
     },
@@ -262,7 +262,7 @@
       {
         "question": "什么是Heroic？",
         "answers": [
-          "Heroic是一个开源的轻量级游戏启动器，可用于Linux、Windows和macOS。它是Epic Games Launcher和GOG Galaxy的替代品，并专注于隐私、使用更少资源以及支持一系列工具，如Wine、Proton、Crossover、DXVK和VKD3D。"
+          "Heroic 是一款开源、轻量的游戏启动器，支持 Linux、Windows 和 macOS，在 Steam Deck 上也能流畅运行。您可以安装并游玩 Epic Games Store、GOG、Amazon Prime Gaming 和 Zoom Platform（在 Linux 上为实验性）的游戏，它注重隐私、更少的资源占用，并支持 Wine、Proton、Crossover、DXVK 和 VKD3D 等一系列工具。"
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Heroic会收集我的数据、用户名或密码吗？",
         "answers": [
           "不会，Heroic是一个专注于隐私的应用程序，不会从您的计算机或设备收集数据。它不会收集您的用户名、密码或任何其他个人信息。您将登录官方Epic Games Store或GOG网站，然后Heroic只会保留一个令牌，仅用于从这些商店列出、下载和启动游戏。",
-          "此外，Heroic不会从您的应用程序使用中收集使用数据或分析。您的隐私对我们很重要，我们采取措施确保您的数据安全且未经您的同意不会被收集或共享。"
+          "使用分析是可选的，默认处于关闭状态。如果您选择启用，Heroic 会使用 Plausible，一个开源、注重隐私且不使用 Cookie 的分析服务，来收集匿名、汇总的使用数据，以帮助指导开发。其中不包含任何个人信息，您可以随时将其关闭，未经您的同意不会共享任何内容。"
         ]
       },
       {
@@ -310,15 +310,19 @@
           "支持自定义主题",
           "下载队列",
           "添加GOG和Epic以外的游戏和应用程序",
+          "支持 Steam 游戏",
+          "支持 itch.io 游戏",
+          "支持 Zoom Platform 游戏（在 Linux 上为实验性）",
           "未来计划的功能包括：",
-          "支持其他商店（如Amazon Gaming和IndieGala）",
-          "玩GOG游戏在线"
+          "原生支持 EA 游戏",
+          "原生支持 Battle.net",
+          "原生支持 Ubisoft 游戏"
         ]
       },
       {
         "question": "Heroic支持哪些操作系统？",
         "answers": [
-          "Linux：Ubuntu 22.04或更新，OpenSuse Tumbleweed，Fedora 37或更新，Arch Linux和衍生（例如Manjaro、Garuda和EndeavourOS）。Heroic将在大多数其他Linux发行版上运行，但可能需要额外配置和故障排除。它也在SteamOS上受支持，但下载仅通过Discover软件中心可用。",
+          "Linux：Ubuntu（最新 2 个 LTS 版本）、OpenSuse Tumbleweed、Fedora（最新 2 个版本）、Arch Linux 及衍生版（如 Manjaro、Garuda 和 EndeavourOS）。Heroic 可在大多数其他 Linux 发行版上运行，但可能需要额外的配置和故障排除。SteamOS 也受支持，但只能通过 Discover 软件中心下载。",
           "Windows：Windows 10和11",
           "macOS：macOS 14或更新。"
         ]
@@ -370,8 +374,7 @@
         "question": "什么是Crossover，它如何与Heroic一起工作？",
         "answers": [
           "Crossover是一个商业软件，允许在Linux和macOS上运行Windows应用程序。它由CodeWeavers开发，可以从他们的网站购买：https://www.codeweavers.com/ 。",
-          "在Heroic中，您可以通过在游戏设置中选择“Crossover”版本并选择bottle名称（默认为HEROIC）来使用Crossover在macOS上运行Windows游戏。请注意Crossover是第三方软件，其使用不受Heroic官方支持。",
-          "如果您决定购买Crossover，您可以使用优惠券代码LEGENDARY获得折扣并支持Legendary应用程序的开发，该应用程序由Heroic用于与Epic Games Store集成。"
+          "在Heroic中，您可以通过在游戏设置中选择“Crossover”版本并选择bottle名称（默认为HEROIC）来使用Crossover在macOS上运行Windows游戏。请注意Crossover是第三方软件，其使用不受Heroic官方支持。"
         ]
       },
       {

@@ -158,7 +158,7 @@
     "subtitle": "A Heroic elérhető minden fő operációs rendszeren.",
     "supportedOS": "Támogatott OS verziók:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 vagy újabb, OpenSuse Tumbleweed, Fedora 37 vagy újabb, Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
+      "linux": "Ubuntu (a legutóbbi 2 LTS-verzió), OpenSuse Tumbleweed, Fedora (a legutóbbi 2 verzió), Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
       "windows": "Windows 10 és 11",
       "macos": "macOS 14 vagy újabb."
     },
@@ -262,7 +262,7 @@
       {
         "question": "Mi a Heroic?",
         "answers": [
-          "A Heroic egy nyílt forráskódú, könnyű játék indító, amely elérhető Linux, Windows és macOS rendszereken. Ez egy alternatíva az Epic Games Launcher és GOG Galaxy számára, és a magánéletre, kevesebb erőforrás használatára és számos eszköz támogatására fókuszál, mint Wine, Proton, Crossover, DXVK és VKD3D."
+          "A Heroic egy könnyűsúlyú, nyílt forráskódú játékindító Linuxra, Windowsra és macOS-re, és a Steam Deckön is remekül fut. Segítségével az Epic Games Store, a GOG, az Amazon Prime Gaming és a Zoom Platform (Linuxon kísérleti) játékait telepítheted és játszhatod, és a magánszférára, az alacsonyabb erőforrás-használatra, valamint olyan eszközök támogatására összpontosít, mint a Wine, a Proton, a Crossover, a DXVK és a VKD3D."
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Gyűjt a Heroic adatokat, felhasználónevet vagy jelszót?",
         "answers": [
           "Nem, a Heroic egy magánélet-központú alkalmazás és nem gyűjt adatokat a számítógépedről vagy eszközödről. Nem gyűjt felhasználónevet, jelszót vagy bármilyen más személyes adatot. Bejelentkezel az hivatalos Epic Games Store vagy GOG weboldalra, majd a Heroic csak egy tokent tart meg, amely csak azokból az áruházakból való játékok listázására, letöltésére és indítására szolgál.",
-          "Továbbá a Heroic nem gyűjt használati adatokat vagy elemzéseket az alkalmazás használatodból. A magánélet fontos számunkra és lépéseket teszünk annak biztosítására, hogy az adataid biztonságosak legyenek és ne gyűjtésre kerüljenek vagy megosztásra kerüljenek az engedélyed nélkül."
+          "A használati statisztikák opcionálisak, és alapértelmezés szerint ki vannak kapcsolva. Ha bekapcsolod, a Heroic a Plausible-t használja, egy nyílt forráskódú, adatvédelmet tisztelő, sütimentes elemzőszolgáltatást, amely névtelen, összesített használati adatokat gyűjt, amelyek segítik a fejlesztést. Személyes adatokat nem tartalmaz, bármikor kikapcsolhatod, és a beleegyezésed nélkül semmit sem osztunk meg."
         ]
       },
       {
@@ -310,15 +310,19 @@
           "Egyéni témák támogatása",
           "Letöltési sor",
           "Játékok és alkalmazások hozzáadása GOG és Epic kívül",
+          "Steam-játékok támogatása",
+          "itch.io-játékok támogatása",
+          "Zoom Platform-játékok támogatása (kísérleti Linuxon)",
           "Tervezett funkciók a jövőre:",
-          "Támogatás más áruházak számára (mint Amazon Gaming és IndieGala)",
-          "GOG játékok online játékának támogatása"
+          "EA-játékok natív támogatása",
+          "Battle.net natív támogatása",
+          "Ubisoft-játékok natív támogatása"
         ]
       },
       {
         "question": "Milyen operációs rendszereket támogat a Heroic?",
         "answers": [
-          "Linux: Ubuntu 22.04 vagy újabb, OpenSuse Tumbleweed, Fedora 37 vagy újabb, Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
+          "Linux: Ubuntu (a legutóbbi 2 LTS-verzió), OpenSuse Tumbleweed, Fedora (a legutóbbi 2 verzió), Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
           "Windows: Windows 10 és 11",
           "macOS: macOS 14 vagy újabb."
         ]
@@ -370,8 +374,7 @@
         "question": "Mi a Crossover és hogyan működik a Heroic-kal?",
         "answers": [
           "A Crossover egy kereskedelmi szoftver, amely lehetővé teszi Windows alkalmazások futtatását Linux-on és macOS-en. A CodeWeavers fejleszti és megvásárolható a weboldalukon: https://www.codeweavers.com/ .",
-          "A Heroic-ban Crossover-t használhatsz Windows játékok futtatására macOS-en a játék beállításokban a \"Crossover\" verzió kiválasztásával és a bottle név megadásával (alapértelmezett HEROIC). Kérjük, vedd figyelembe, hogy a Crossover harmadik fél szoftver és használata nem támogatott hivatalosan Heroic által.",
-          "Ha úgy döntesz, hogy megvásárolod a Crossover-t, használhatod a LEGENDARY kupon kódot kedvezményért és a Legendary alkalmazás fejlesztésének támogatására, amelyet a Heroic használ az Epic Games Store integrációjához."
+          "A Heroic-ban Crossover-t használhatsz Windows játékok futtatására macOS-en a játék beállításokban a \"Crossover\" verzió kiválasztásával és a bottle név megadásával (alapértelmezett HEROIC). Kérjük, vedd figyelembe, hogy a Crossover harmadik fél szoftver és használata nem támogatott hivatalosan Heroic által."
         ]
       },
       {

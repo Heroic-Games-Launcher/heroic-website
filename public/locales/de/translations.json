@@ -158,7 +158,7 @@
     "subtitle": "Heroic ist für alle wichtigen Betriebssysteme verfügbar.",
     "supportedOS": "Unterstützte OS-Versionen:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 oder neuer, OpenSuse Tumbleweed, Fedora 37 oder neuer, Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
+      "linux": "Ubuntu (die letzten 2 LTS-Versionen), OpenSuse Tumbleweed, Fedora (die letzten 2 Versionen), Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
       "windows": "Windows 10 und 11",
       "macos": "macOS 14 oder neuer."
     },
@@ -262,7 +262,7 @@
       {
         "question": "Was ist Heroic?",
         "answers": [
-          "Heroic ist ein quelloffener, leichtgewichtiger Spiele-Launcher, der für Linux, Windows und macOS verfügbar ist. Es ist eine Alternative zum Epic Games Launcher und GOG Galaxy und konzentriert sich auf Datenschutz, weniger Ressourcenverbrauch und die Unterstützung einer Reihe von Tools wie Wine, Proton, Crossover, DXVK und VKD3D."
+          "Heroic ist ein schlanker Open-Source-Spielelauncher für Linux, Windows und macOS, der auch auf dem Steam Deck hervorragend läuft. Du kannst damit Spiele aus dem Epic Games Store, von GOG, Amazon Prime Gaming und Zoom Platform (experimentell unter Linux) installieren und spielen. Heroic legt Wert auf Datenschutz, einen geringen Ressourcenverbrauch und die Unterstützung einer Reihe von Tools wie Wine, Proton, Crossover, DXVK und VKD3D."
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Sammelt Heroic meine Daten, Benutzername oder Passwort?",
         "answers": [
           "Nein, Heroic ist eine datenschutzorientierte Anwendung und sammelt keine Daten von deinem Computer oder Gerät. Es sammelt nicht deinen Benutzernamen, Passwort oder andere persönliche Informationen. Du meldest dich auf der offiziellen Epic Games Store- oder GOG-Website an und Heroic behält nur ein Token, das nur dazu dient, Spiele von diesen Stores aufzulisten, herunterzuladen und zu starten.",
-          "Darüber hinaus sammelt Heroic keine Nutzungsdaten oder Analysen von deiner Nutzung der Anwendung. Deine Privatsphäre ist uns wichtig und wir ergreifen Maßnahmen, um sicherzustellen, dass deine Daten sicher sind und nicht ohne deine Zustimmung gesammelt oder geteilt werden."
+          "Die Nutzungsanalyse ist optional und standardmäßig deaktiviert. Wenn du zustimmst, verwendet Heroic Plausible, einen datenschutzfreundlichen Open-Source-Analysedienst ohne Cookies, um anonyme, aggregierte Nutzungsdaten zu sammeln, die die Entwicklung unterstützen. Es werden keine persönlichen Daten erfasst, du kannst die Analyse jederzeit deaktivieren, und ohne deine Zustimmung wird nichts weitergegeben."
         ]
       },
       {
@@ -310,15 +310,19 @@
           "Unterstützung für benutzerdefinierte Themen",
           "Download-Warteschlange",
           "Hinzufügen von Spielen und Anwendungen außerhalb von GOG und Epic",
+          "Unterstützung für Steam-Spiele",
+          "Unterstützung für itch.io-Spiele",
+          "Unterstützung für Zoom Platform-Spiele (experimentell unter Linux)",
           "Für die Zukunft geplante Funktionen umfassen:",
-          "Unterstützung für andere Stores (wie Amazon Gaming und IndieGala)",
-          "Spielen von GOG-Spielen online"
+          "Native Unterstützung für EA-Spiele",
+          "Native Unterstützung für Battle.net",
+          "Native Unterstützung für Ubisoft-Spiele"
         ]
       },
       {
         "question": "Was sind die unterstützten Betriebssysteme für Heroic?",
         "answers": [
-          "Linux: Ubuntu 22.04 oder neuer, OpenSuse Tumbleweed, Fedora 37 oder neuer, Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
+          "Linux: Ubuntu (die letzten 2 LTS-Versionen), OpenSuse Tumbleweed, Fedora (die letzten 2 Versionen), Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
           "Windows: Windows 10 und 11",
           "macOS: macOS 14 oder neuer."
         ]
@@ -370,8 +374,7 @@
         "question": "Was ist Crossover und wie funktioniert es mit Heroic?",
         "answers": [
           "Crossover ist eine kommerzielle Software, die es dir ermöglicht, Windows-Anwendungen auf Linux und macOS auszuführen. Es wird von CodeWeavers entwickelt und kann von ihrer Website erworben werden: https://www.codeweavers.com/ .",
-          "In Heroic kannst du Crossover verwenden, um Windows-Spiele auf macOS auszuführen, indem du die \"Crossover\"-Version in den Spieleinstellungen auswählst und auch den Bottle-Namen (Standard ist HEROIC). Bitte beachte, dass Crossover eine Drittsoftware ist und seine Nutzung nicht offiziell von Heroic unterstützt wird.",
-          "Wenn du dich entscheidest, Crossover zu kaufen, kannst du den Coupon-Code LEGENDARY verwenden, um einen Rabatt zu erhalten und die Entwicklung der Legendary-App zu unterstützen, die von Heroic für die Integration mit dem Epic Games Store verwendet wird."
+          "In Heroic kannst du Crossover verwenden, um Windows-Spiele auf macOS auszuführen, indem du die \"Crossover\"-Version in den Spieleinstellungen auswählst und auch den Bottle-Namen (Standard ist HEROIC). Bitte beachte, dass Crossover eine Drittsoftware ist und seine Nutzung nicht offiziell von Heroic unterstützt wird."
         ]
       },
       {

@@ -158,7 +158,7 @@
     "subtitle": "Heroic은 모든 주요 운영 체제에서 사용할 수 있습니다.",
     "supportedOS": "지원되는 OS 버전:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 이상, OpenSuse Tumbleweed, Fedora 37 이상, Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
+      "linux": "Ubuntu(최신 LTS 2개 버전), OpenSuse Tumbleweed, Fedora(최신 2개 버전), Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
       "windows": "Windows 10 및 11",
       "macos": "macOS 14 이상."
     },
@@ -262,7 +262,7 @@
       {
         "question": "Heroic은 무엇인가요?",
         "answers": [
-          "Heroic은 Linux, Windows 및 macOS에서 사용할 수 있는 오픈 소스 경량 게임 런처입니다. Epic Games Launcher 및 GOG Galaxy의 대안으로, 프라이버시, 적은 리소스 사용 및 Wine, Proton, Crossover, DXVK, VKD3D와 같은 도구 지원에 초점을 맞춥니다."
+          "Heroic은 Linux, Windows, macOS에서 사용할 수 있는 오픈 소스 경량 게임 런처로, Steam Deck에서도 훌륭하게 동작합니다. Epic Games Store, GOG, Amazon Prime Gaming, Zoom Platform(Linux에서는 실험적)의 게임을 설치하고 플레이할 수 있으며, 개인정보 보호, 적은 자원 사용, Wine, Proton, Crossover, DXVK, VKD3D 같은 다양한 도구 지원에 중점을 둡니다."
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Heroic은 내 데이터를 수집하나요, 사용자 이름이나 비밀번호를?",
         "answers": [
           "아니요, Heroic은 프라이버시에 초점을 맞춘 애플리케이션으로, 귀하의 컴퓨터나 장치에서 데이터를 수집하지 않습니다. 귀하는 공식 Epic Games Store 또는 GOG 웹사이트에 로그인하고, 그 후 Heroic은 그러한 스토어에서 게임을 나열, 다운로드 및 실행하기 위해 토큰만 유지합니다.",
-          "또한, Heroic은 귀하의 애플리케이션 사용으로부터 사용 데이터나 분석을 수집하지 않습니다. 귀하의 프라이버시는 우리에게 중요하며, 귀하의 데이터가 안전하고 귀하의 동의 없이 수집되거나 공유되지 않도록 조치를 취합니다."
+          "사용 통계는 선택 사항이며 기본적으로 꺼져 있습니다. 참여를 선택하면 Heroic은 오픈 소스이며 개인정보 보호를 중시하고 쿠키를 사용하지 않는 분석 서비스인 Plausible을 사용해 개발에 도움이 되는 익명의 집계된 사용 데이터를 수집합니다. 개인 정보는 포함되지 않으며 언제든지 비활성화할 수 있고, 동의 없이 공유되는 것은 없습니다."
         ]
       },
       {
@@ -310,15 +310,19 @@
           "사용자 정의 테마 지원",
           "다운로드 큐",
           "GOG 및 Epic 외 게임 및 애플리케이션 추가",
+          "Steam 게임 지원",
+          "itch.io 게임 지원",
+          "Zoom Platform 게임 지원 (Linux에서는 실험적)",
           "미래 기능에는:",
-          "Amazon Gaming 및 IndieGala와 같은 다른 스토어 지원",
-          "GOG 게임 온라인 플레이"
+          "EA 게임 네이티브 지원",
+          "Battle.net 네이티브 지원",
+          "Ubisoft 게임 네이티브 지원"
         ]
       },
       {
         "question": "Heroic의 지원되는 운영 체제는 무엇인가요?",
         "answers": [
-          "Linux: Ubuntu 22.04 이상, OpenSuse Tumbleweed, Fedora 37 이상, Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
+          "Linux: Ubuntu(최신 LTS 2개 버전), OpenSuse Tumbleweed, Fedora(최신 2개 버전), Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
           "Windows: Windows 10 및 11",
           "macOS: macOS 14 이상."
         ]
@@ -370,8 +374,7 @@
         "question": "Crossover는 무엇이며, Heroic에서 어떻게 작동하나요?",
         "answers": [
           "Crossover는 Linux 및 macOS에서 Windows 애플리케이션을 실행하기 위한 상업 소프트웨어입니다. CodeWeavers에 의해 개발되며, 그들의 웹사이트에서 구매할 수 있습니다: https://www.codeweavers.com/ .",
-          "Heroic에서는 게임 설정에서 \"Crossover\" 버전을 선택하고 bottle 이름도 선택하여 macOS에서 Windows 게임을 실행할 수 있습니다 (기본은 HEROIC). Crossover는 제3자 소프트웨어이며, 그 사용은 Heroic에 의해 공식적으로 지원되지 않음을 유의하세요.",
-          "Crossover를 구매하려는 경우, LEGENDARY 쿠폰 코드를 사용하여 할인을 받고, Heroic이 Epic Games Store와 통합하는 데 사용하는 Legendary 앱의 개발을 지원할 수 있습니다."
+          "Heroic에서는 게임 설정에서 \"Crossover\" 버전을 선택하고 bottle 이름도 선택하여 macOS에서 Windows 게임을 실행할 수 있습니다 (기본은 HEROIC). Crossover는 제3자 소프트웨어이며, 그 사용은 Heroic에 의해 공식적으로 지원되지 않음을 유의하세요."
         ]
       },
       {
