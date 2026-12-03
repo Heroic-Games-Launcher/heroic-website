@@ -23,7 +23,7 @@ const faqs = [
     id: 'what-do-i-need',
     question: 'What do I need to play Fortnite on Linux?',
     answer:
-      "You need a 64-bit Linux distro with Secure Boot using your distro's keys, TPM 2.0, IOMMU enabled, and kernel lockdown. Install Heroic (AppImage, deb, rpm or Flatpak), sign in to Epic, and install Fortnite from your library. Flatpak also needs the EAC helper."
+      "You need a 64-bit Linux distro with Secure Boot using your distro's keys, TPM 2.0, IOMMU enabled, and kernel lockdown. Install Heroic (AppImage, deb, rpm or Flatpak), sign in to Epic, and turn on Settings → Advanced → Allow installation of games with broken or denied anticheat. Heroic 2.x can block the Fortnite install without this option. Then install Fortnite from your library. Flatpak also needs the EAC helper."
   },
   {
     id: 'steam-deck-and-steamos',
@@ -162,6 +162,14 @@ const FortniteLinux: NextPage = () => {
             }}
           >
             <li>Install Heroic and sign in to your Epic account.</li>
+            <li>
+              In Heroic 2.x, open Settings → Advanced and turn on{' '}
+              <strong>
+                Allow installation of games with broken or denied anticheat
+              </strong>
+              . Heroic can still list Fortnite as denied in its anticheat data,
+              and the install is blocked until this option is on.
+            </li>
             <li>
               Check that Secure Boot, TPM 2.0, IOMMU and kernel lockdown are
               enabled, and install the EAC helper if you use the Flatpak.
