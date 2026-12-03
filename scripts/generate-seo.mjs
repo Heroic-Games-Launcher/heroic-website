@@ -26,7 +26,8 @@ const lastModified = (file) => {
       'git',
       ['log', '-1', '--format=%cI', '--', file],
       {
-        encoding: 'utf8'
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore']
       }
     ).trim()
     if (/^\d{4}-\d{2}-\d{2}T/.test(date)) {
