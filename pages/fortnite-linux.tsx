@@ -15,7 +15,7 @@ const UPDATED = '2026-12-03'
 const faqs = [
   {
     id: 'does-fortnite-work-on-linux',
-    question: 'Does Fortnite work on Linux?',
+    question: 'Can I play Fortnite on Linux with Heroic?',
     answer:
       "Yes, in beta. Epic enabled Easy Anti-Cheat for Linux, so Fortnite runs in Heroic through Proton when your system meets Epic's requirements: Secure Boot with your distro's keys, TPM 2.0, and IOMMU enabled. Results still vary by distro and hardware."
   },
@@ -99,7 +99,12 @@ const FortniteLinux: NextPage = () => {
           </p>
 
           <aside className={styles.callout}>
-            <p>Steam Deck and SteamOS are not supported for Fortnite yet.</p>
+            <p>
+              <strong>
+                Steam Deck, SteamOS and Steam Machine are not supported for
+                Fortnite yet.
+              </strong>
+            </p>
             <p>
               Heroic itself still runs on Steam Deck for your other games.{' '}
               <Link href="/steamdeck">
@@ -112,7 +117,7 @@ const FortniteLinux: NextPage = () => {
           <hr className="spacer" />
 
           <h2>What you need</h2>
-          <div className="grid" style={{ textAlign: 'left' }}>
+          <div className={styles.cards}>
             <article>
               <h3>Firmware</h3>
               <p>
@@ -124,9 +129,9 @@ const FortniteLinux: NextPage = () => {
             <article>
               <h3>Distro</h3>
               <p>
-                Epic&apos;s guide covers Bazzite, CachyOS, Fedora, Debian and
-                Ubuntu 26.10 or newer (older Ubuntu needs extra GRUB flags).
-                Other distros may work but are not covered.{' '}
+                Ubuntu 26.10 or newer, and Debian (older Ubuntu needs extra GRUB
+                flags; see Epic&apos;s guide). Other distros may work but are
+                not covered.{' '}
                 <a href={EPIC_GUIDE} target="_blank" rel="noreferrer">
                   Epic&apos;s Linux setup guide
                 </a>
@@ -212,11 +217,20 @@ const FortniteLinux: NextPage = () => {
             </thead>
             <tbody>
               <tr>
-                <td>Desktop Linux (x86_64)</td>
-                <td>Steam Deck, SteamOS, Steam Machine, tournaments</td>
+                <td>Supported Linux desktop distros (requirements above)</td>
+                <td>Steam Deck, SteamOS, Steam Machine</td>
               </tr>
             </tbody>
           </table>
+          <p
+            style={{
+              maxWidth: '720px',
+              margin: '12px auto 0',
+              textAlign: 'left'
+            }}
+          >
+            <strong>Tournaments:</strong> not supported yet.
+          </p>
 
           <hr className="spacer" />
 
