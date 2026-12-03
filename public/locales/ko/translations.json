@@ -22,7 +22,8 @@
   },
   "home": {
     "heroTitle": "히어로처럼 플레이하라!",
-    "heroDescription": "<strong>Linux</strong>, <strong>Windows</strong>, <strong>macOS</strong>용 무료 오픈 소스 <strong>Epic</strong>, <strong>GOG</strong>, <strong>Amazon Prime Games</strong> 런처입니다. <strong>SteamDeck</strong>에서도 사용할 수 있습니다!",
+    "heroHeading": "Linux, Windows, macOS에서 Epic, GOG, Amazon Prime Gaming을 지원하는 Heroic Games Launcher",
+    "heroDescription": "<strong>Linux</strong>, <strong>Windows</strong>, <strong>macOS</strong>용 무료 오픈 소스 <strong>Epic</strong>, <strong>GOG</strong>, <strong>Amazon Prime Gaming</strong> 런처입니다. <strong>Steam Deck</strong>에서도 사용할 수 있습니다!",
     "stats": {
       "downloads": "다운로드",
       "users": "월간 사용자",
@@ -491,7 +492,7 @@
     ]
   },
   "footer": {
-    "tagline": "Linux, Windows, macOS 및 Steam Deck에서 Epic, GOG, Amazon Prime Games를 위한 무료 오픈 소스 게임 런처입니다.",
+    "tagline": "Linux, Windows, macOS 및 Steam Deck에서 Epic, GOG, Amazon Prime Gaming를 위한 무료 오픈 소스 게임 런처입니다.",
     "getHeroic": "Heroic 받기",
     "resources": "리소스",
     "project": "프로젝트",

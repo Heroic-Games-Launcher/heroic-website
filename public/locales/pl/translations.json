@@ -22,7 +22,8 @@
   },
   "home": {
     "heroTitle": "GRAJ JAK BOHATER!",
-    "heroDescription": "Heroic to darmowy i otwarty <strong>Epic</strong>, <strong>GOG</strong> i <strong>Amazon Prime Games</strong> launcher dla <strong>Linux</strong>, <strong>Windows</strong> i <strong>macOS</strong>. Dostępny także na <strong>SteamDecku</strong>!",
+    "heroHeading": "Heroic Games Launcher dla Epic, GOG i Amazon Prime Gaming na Linux, Windows i macOS",
+    "heroDescription": "Heroic to darmowy i otwarty <strong>Epic</strong>, <strong>GOG</strong> i <strong>Amazon Prime Gaming</strong> launcher dla <strong>Linux</strong>, <strong>Windows</strong> i <strong>macOS</strong>. Dostępny także na <strong>Steam Decku</strong>!",
     "stats": {
       "downloads": "Pobrań",
       "users": "Użytkowników miesięcznie",
@@ -491,7 +492,7 @@
     ]
   },
   "footer": {
-    "tagline": "Darmowy program do uruchamiania gier o otwartym kodzie źródłowym dla Epic, GOG i Amazon Prime Games na Linux, Windows, macOS i Steam Deck.",
+    "tagline": "Darmowy program do uruchamiania gier o otwartym kodzie źródłowym dla Epic, GOG i Amazon Prime Gaming na Linux, Windows, macOS i Steam Deck.",
     "getHeroic": "Pobierz Heroic",
     "resources": "Zasoby",
     "project": "Projekt",

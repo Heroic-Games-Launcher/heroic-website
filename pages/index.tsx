@@ -72,7 +72,7 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
     downloadUrl: `${SITE_URL}/downloads`,
     image: `${SITE_URL}/og-image.png`,
     description:
-      'Free and open source launcher for Epic Games, GOG and Amazon Prime Games on Linux, Windows, macOS and the Steam Deck.',
+      'Free and open source launcher for Epic Games, GOG and Amazon Prime Gaming on Linux, Windows, macOS and the Steam Deck.',
     license: 'https://www.gnu.org/licenses/gpl-3.0.html',
     isAccessibleForFree: true,
     ...(version && version.startsWith('v')
@@ -85,8 +85,8 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
   return (
     <>
       <Seo
-        title="Heroic Games Launcher — Free Epic, GOG & Amazon Games Launcher"
-        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Games. Play your games on Linux, Windows, macOS and the Steam Deck."
+        title="Heroic Games Launcher — Free Epic, GOG & Amazon Prime Gaming"
+        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Gaming. Play your games on Linux, Windows, macOS and the Steam Deck."
         jsonLd={[organizationLd, softwareLd]}
       />
       <motion.header
@@ -105,7 +105,8 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
             overflow: 'hidden'
           }}
         >
-          <h1>{t('home.heroTitle')}</h1>
+          <p className={styles.tagline}>{t('home.heroTitle')}</p>
+          <h1 className={styles.heroHeading}>{t('home.heroHeading')}</h1>
           <div
             style={{
               width: '90%',
@@ -115,10 +116,10 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
           >
             <Trans i18nKey="home.heroDescription" t={t}>
               Heroic is a Free and Open Source <strong>Epic</strong>,{' '}
-              <strong>GOG</strong> and <strong>Amazon Prime Games</strong>{' '}
+              <strong>GOG</strong> and <strong>Amazon Prime Gaming</strong>{' '}
               launcher for <strong>Linux</strong>, <strong>Windows</strong> and{' '}
               <strong>macOS</strong>. Also available on the{' '}
-              <strong>SteamDeck</strong>!
+              <strong>Steam Deck</strong>!
             </Trans>
             <div className={styles.buttonContainer}>
               <DownloadButton releases={releases} />

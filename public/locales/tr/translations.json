@@ -22,7 +22,8 @@
   },
   "home": {
     "heroTitle": "KAHRAMANLAR GİBİ OYNA!",
-    "heroDescription": "Heroic, <strong>Linux</strong>, <strong>Windows</strong> ve <strong>macOS</strong> için <strong>Epic</strong>, <strong>GOG</strong> ve <strong>Amazon Prime Oyunları</strong>nı destekleyen, ücretsiz ve açık kaynaklı bir oyun başlatıcısıdır. Ayrıca <strong>Steam Deck</strong> üzerinde de kullanılabilir.",
+    "heroHeading": "Linux, Windows ve macOS'ta Epic, GOG ve Amazon Prime Gaming için Heroic Games Launcher",
+    "heroDescription": "Heroic, <strong>Linux</strong>, <strong>Windows</strong> ve <strong>macOS</strong> için <strong>Epic</strong>, <strong>GOG</strong> ve <strong>Amazon Prime Gaming</strong>'i destekleyen, ücretsiz ve açık kaynaklı bir oyun başlatıcısıdır. Ayrıca <strong>Steam Deck</strong> üzerinde de kullanılabilir.",
     "stats": {
       "downloads": "İndirme",
       "users": "Aylık Kullanıcı",
@@ -492,7 +493,7 @@
     ]
   },
   "footer": {
-    "tagline": "Linux, Windows, macOS ve Steam Deck üzerinde Epic, GOG ve Amazon Prime Games için ücretsiz ve açık kaynaklı oyun başlatıcısı.",
+    "tagline": "Linux, Windows, macOS ve Steam Deck üzerinde Epic, GOG ve Amazon Prime Gaming için ücretsiz ve açık kaynaklı oyun başlatıcısı.",
     "getHeroic": "Heroic'i edinin",
     "resources": "Kaynaklar",
     "project": "Proje",
