@@ -368,8 +368,7 @@
       {
         "question": "Proton nedir ve Heroicle nasıl çalışır?",
         "answers": [
-          "Proton, Valve tarafından geliştirilen ve Linux’ta Windows oyunlarını çalıştırmayı sağlayan bir uyumluluk katmanıdır. Wine tabanlıdır ancak daha fazla oyun için ek yamalar ve iyileştirmeler içerir. Heroic’te Linux’ta Windows oyunlarını çalıştırmak için Proton’u kullanabilirsiniz. Her oyun için kullanılacak Proton sürümünü seçebilir ve Heroic içindeki Wine yöneticisi kısmından özel Proton sürümleri indirebilirsiniz.",
-          "Proton Steam dışı oyunlar için tasarlanmamıştır, bu nedenle sonuçlar oyuna göre değişebilir. Oyun uyumluluğunu ProtonDB sitesinden kontrol edebilirsiniz: https://www.protondb.com"
+          "Proton, Valve tarafından geliştirilen ve Linux’ta Windows oyunlarını çalıştırmayı sağlayan bir uyumluluk katmanıdır. Wine tabanlıdır ancak daha fazla oyun için ek yamalar ve iyileştirmeler içerir. Heroic’te Linux’ta Windows oyunlarını çalıştırmak için Proton’u kullanabilirsiniz. Her oyun için kullanılacak Proton sürümünü seçebilir ve Heroic içindeki Wine yöneticisi kısmından özel Proton sürümleri indirebilirsiniz. Proton Steam dışı oyunlar için tasarlanmamıştır, bu nedenle sonuçlar oyuna göre değişebilir. Oyun uyumluluğunu ProtonDB sitesinden kontrol edebilirsiniz: https://www.protondb.com"
         ]
       },
       {
