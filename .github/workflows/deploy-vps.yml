@@ -16,6 +16,11 @@ on:
   schedule:
     - cron: '0 0 * * *'
 
+# Serialize deploys so overlapping merges do not race on the deploy branch.
+concurrency:
+  group: deploy-vps
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
