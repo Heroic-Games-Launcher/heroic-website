@@ -86,7 +86,7 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
     <>
       <Seo
         title="Heroic Games Launcher — Free Epic, GOG & Amazon Prime Gaming"
-        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Gaming. Play your games on Linux, Windows and macOS and the Steam Deck."
+        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Gaming. Play your games on Linux, Windows, macOS and the Steam Deck."
         jsonLd={[organizationLd, softwareLd]}
       />
       <motion.header
