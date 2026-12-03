@@ -36,7 +36,13 @@ const defaultUrl =
 
 export const getLatestReleases = async (): Promise<ReleaseUrls> => {
   try {
-    const data = await fetch(githubApi)
+    const token = process.env.GITHUB_TOKEN
+    const data = await fetch(githubApi, {
+      headers: {
+        Accept: 'application/vnd.github+json',
+        ...(token ? { Authorization: `Bearer ${token}` } : {})
+      }
+    })
     const releases: Release[] = await data.json()
 
     // The API returns releases newest-first by creation date, but a beta created

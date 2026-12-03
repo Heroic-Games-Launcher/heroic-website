@@ -38,6 +38,8 @@ jobs:
           node-version: '22'
 
       - run: pnpm install && pnpm build && pnpm export
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish static export to the deploy branch
         run: |

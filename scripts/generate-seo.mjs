@@ -19,8 +19,12 @@ const buildTime = new Date().toISOString()
 
 const getStableVersion = async () => {
   try {
+    const token = process.env.GITHUB_TOKEN
     const response = await fetch(RELEASES_API, {
-      headers: { Accept: 'application/vnd.github+json' }
+      headers: {
+        Accept: 'application/vnd.github+json',
+        ...(token ? { Authorization: `Bearer ${token}` } : {})
+      }
     })
     if (!response.ok) {
       throw new Error(`GitHub returned ${response.status}`)
