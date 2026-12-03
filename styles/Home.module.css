@@ -1,12 +1,12 @@
 .heroHeader {
   margin-top: 88px;
-  margin-bottom: 112px;
+  margin-bottom: 0;
 }
 
 @media (max-width: 768px) {
   .heroHeader {
     margin-top: 40px;
-    margin-bottom: 56px;
+    margin-bottom: 0;
   }
 }
 
