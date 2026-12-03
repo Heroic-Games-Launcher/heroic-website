@@ -370,8 +370,7 @@
         "question": "¿Qué es Crossover y cómo funciona con Heroic?",
         "answers": [
           "Crossover es un software comercial que permite ejecutar aplicaciones de Windows en Linux y macOS. Es desarrollado por CodeWeavers y puede ser comprado desde su sitio web: https://www.codeweavers.com/ .",
-          "En Heroic, puedes usar Crossover para ejecutar juegos de Windows en macOS seleccionando la versión \"Crossover\" en las configuraciones del juego y también el nombre del bottle (por defecto es HEROIC). Por favor nota que Crossover es un software de terceros y su uso no está soportado oficialmente por Heroic.",
-          "Si decides comprar Crossover, puedes usar el código de cupón LEGENDARY para obtener un descuento y apoyar el desarrollo de la app Legendary, que es usada por Heroic para integrar con el Epic Games Store."
+          "En Heroic, puedes usar Crossover para ejecutar juegos de Windows en macOS seleccionando la versión \"Crossover\" en las configuraciones del juego y también el nombre del bottle (por defecto es HEROIC). Por favor nota que Crossover es un software de terceros y su uso no está soportado oficialmente por Heroic."
         ]
       },
       {

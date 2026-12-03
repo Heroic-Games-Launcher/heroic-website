@@ -371,8 +371,7 @@
         "question": "Crossover nedir ve Heroic ile nasıl çalışır?",
         "answers": [
           "Crossover, Windows uygulamalarını Linux ve macOS’te çalıştırmanızı sağlayan ticari bir yazılımdır. CodeWeavers tarafından geliştirilmiştir ve https://www.codeweavers.com/ adresinden satın alınabilir.",
-          "Heroic ile, macOS üzerinde Windows oyunlarını oyun ayarlarında \"Crossover\" sürümünü ve ayrıca bottle adını (varsayılan: HEROIC) seçerek oynayabilirsiniz. Ancak Crossover üçüncü taraf bir yazılımdır ve Heroic tarafından resmi olarak desteklenmez.",
-          "Crossover satın almaya karar verirseniz, LEGENDARY kupon kodunu kullanarak indirim alabilir ve Heroic’in Epic Games Store entegrasyonu için kullandığı Legendary uygulamasının geliştirilmesini destekleyebilirsiniz."
+          "Heroic ile, macOS üzerinde Windows oyunlarını oyun ayarlarında \"Crossover\" sürümünü ve ayrıca bottle adını (varsayılan: HEROIC) seçerek oynayabilirsiniz. Ancak Crossover üçüncü taraf bir yazılımdır ve Heroic tarafından resmi olarak desteklenmez."
         ]
       },
       {

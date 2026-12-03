@@ -370,8 +370,7 @@
         "question": "什么是Crossover，它如何与Heroic一起工作？",
         "answers": [
           "Crossover是一个商业软件，允许在Linux和macOS上运行Windows应用程序。它由CodeWeavers开发，可以从他们的网站购买：https://www.codeweavers.com/ 。",
-          "在Heroic中，您可以通过在游戏设置中选择“Crossover”版本并选择bottle名称（默认为HEROIC）来使用Crossover在macOS上运行Windows游戏。请注意Crossover是第三方软件，其使用不受Heroic官方支持。",
-          "如果您决定购买Crossover，您可以使用优惠券代码LEGENDARY获得折扣并支持Legendary应用程序的开发，该应用程序由Heroic用于与Epic Games Store集成。"
+          "在Heroic中，您可以通过在游戏设置中选择“Crossover”版本并选择bottle名称（默认为HEROIC）来使用Crossover在macOS上运行Windows游戏。请注意Crossover是第三方软件，其使用不受Heroic官方支持。"
         ]
       },
       {

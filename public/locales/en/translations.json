@@ -315,7 +315,7 @@
         "question": "Does Heroic collect my data, username, or password?",
         "answers": [
           "No, Heroic is a privacy-centered application and does not collect any personal data from your computer or device. It does not collect your username, password, or any other personal information. You will login on the official Epic Games Store or GOG website and then Heroic will keep only a token that serves only to list, download and to launch games from those stores.",
-          "Usage analytics are optional and turned off by default. If you choose to opt in, Heroic uses Plausible, a privacy-friendly and cookieless analytics service, to collect anonymous, aggregated usage data that helps guide development. No personal information is included, you can disable it at any time, and nothing is shared without your consent."
+          "Usage analytics are optional and turned off by default. If you choose to opt in, Heroic uses Plausible, an open source, privacy-friendly and cookieless analytics service, to collect anonymous, aggregated usage data that helps guide development. No personal information is included, you can disable it at any time, and nothing is shared without your consent."
         ]
       },
       {
@@ -350,16 +350,18 @@
           "Custom theming support",
           "Download queue",
           "Add games and applications outside of GOG and Epic Games",
+          "Support for Steam games",
+          "Support for itch.io games",
           "Planned features for the future include:",
-          "Support for itch.io",
-          "Support for Humble Bundle",
-          "Tighter integration with EA games"
+          "Native support for EA games",
+          "Native support for Battle.net",
+          "Native support for Ubisoft games"
         ]
       },
       {
         "question": "What are the supported operating systems for Heroic?",
         "answers": [
-          "Linux: Ubuntu 22.04 or newer, OpenSuse Tumbleweed, Fedora 37 or newer, Arch Linux and derivatives (such as Manjaro, Garuda, and EndeavourOS). Heroic will work on most other Linux distros, but it may require some additional setup and troubleshooting. It is also supported on SteamOS, but downloading is only available through the Discover software center.",
+          "Linux: Ubuntu (latest 2 LTS versions), OpenSuse Tumbleweed, Fedora (latest 2 versions), Arch Linux and derivatives (such as Manjaro, Garuda, and EndeavourOS). Heroic will work on most other Linux distros, but it may require some additional setup and troubleshooting. It is also supported on SteamOS, but downloading is only available through the Discover software center.",
           "Windows: Windows 10 and 11",
           "macOS: macOS 14 or newer."
         ]
@@ -411,8 +413,7 @@
         "question": "What is Crossover and how does it work with Heroic?",
         "answers": [
           "Crossover is a commercial software that allows you to run Windows applications on Linux and macOS. It is developed by CodeWeavers and can be purchased from their website: https://www.codeweavers.com/ .",
-          "In Heroic, you can use Crossover to run Windows games on macOS by selecting the \"Crossover\" version in the game settings and also the bottle name (default is HEROIC). Please note that Crossover is a third-party software and its usage is not officially supported by Heroic.",
-          "If you decide to purchase Crossover, you can use the coupon code LEGENDARY to get a discount and support the development of the Legendary app, which is used by Heroic to integrate with the Epic Games Store."
+          "In Heroic, you can use Crossover to run Windows games on macOS by selecting the \"Crossover\" version in the game settings and also the bottle name (default is HEROIC). Please note that Crossover is a third-party software and its usage is not officially supported by Heroic."
         ]
       },
       {
@@ -510,7 +511,9 @@
       },
       {
         "question": "Is Heroic free to use?",
-        "answers": ["Yes, Heroic is completely free to use."]
+        "answers": [
+          "Yes, Heroic is completely free to use."
+        ]
       },
       {
         "question": "Are there any alternatives to Heroic?",

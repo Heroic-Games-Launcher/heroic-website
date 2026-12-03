@@ -370,8 +370,7 @@
         "question": "Mi a Crossover és hogyan működik a Heroic-kal?",
         "answers": [
           "A Crossover egy kereskedelmi szoftver, amely lehetővé teszi Windows alkalmazások futtatását Linux-on és macOS-en. A CodeWeavers fejleszti és megvásárolható a weboldalukon: https://www.codeweavers.com/ .",
-          "A Heroic-ban Crossover-t használhatsz Windows játékok futtatására macOS-en a játék beállításokban a \"Crossover\" verzió kiválasztásával és a bottle név megadásával (alapértelmezett HEROIC). Kérjük, vedd figyelembe, hogy a Crossover harmadik fél szoftver és használata nem támogatott hivatalosan Heroic által.",
-          "Ha úgy döntesz, hogy megvásárolod a Crossover-t, használhatod a LEGENDARY kupon kódot kedvezményért és a Legendary alkalmazás fejlesztésének támogatására, amelyet a Heroic használ az Epic Games Store integrációjához."
+          "A Heroic-ban Crossover-t használhatsz Windows játékok futtatására macOS-en a játék beállításokban a \"Crossover\" verzió kiválasztásával és a bottle név megadásával (alapértelmezett HEROIC). Kérjük, vedd figyelembe, hogy a Crossover harmadik fél szoftver és használata nem támogatott hivatalosan Heroic által."
         ]
       },
       {
