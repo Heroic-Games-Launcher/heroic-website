@@ -20,7 +20,7 @@ const SteamDeck: NextPage<SteamDeckProps> = ({ version }) => {
     '@id': 'https://heroicgameslauncher.com/#software',
     name: 'Heroic Games Launcher',
     applicationCategory: 'GameApplication',
-    operatingSystem: 'Linux',
+    operatingSystem: 'Linux, Windows, macOS',
     url: SITE_URL,
     downloadUrl: `${SITE_URL}/downloads`,
     image: `${SITE_URL}/og-image.png`,
