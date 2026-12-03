@@ -58,9 +58,15 @@ const checks = [
 const normalizePath = (path) => (path === '/' ? '/' : path.replace(/\/+$/, ''))
 
 const redirectTarget = (location) => {
+  if (!location) return null
+
   try {
     const url = new URL(location, BASE)
-    return { origin: url.origin, path: normalizePath(url.pathname) }
+    return {
+      origin: url.origin,
+      path: normalizePath(url.pathname),
+      rawPath: url.pathname
+    }
   } catch {
     return null
   }
@@ -100,7 +106,8 @@ const run = async () => {
       if (
         !target ||
         target.origin !== APEX.origin ||
-        target.path !== normalizePath(check.location)
+        target.path !== normalizePath(check.location) ||
+        target.rawPath === check.path
       ) {
         problems.push(
           `expected redirect to ${check.location}, got ${
@@ -134,7 +141,11 @@ const run = async () => {
       } catch {
         target = null
       }
-      if (result.status === 301 && target?.hostname === APEX.hostname) {
+      if (
+        result.status === 301 &&
+        target?.protocol === 'https:' &&
+        target.hostname === APEX.hostname
+      ) {
         console.log(`ok    ${name} (www -> ${location})`)
       } else {
         failed++
