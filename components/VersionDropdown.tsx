@@ -105,6 +105,9 @@ export default function VersionDropdown({ label, options, onSelect }: Props) {
         }}
       >
         <span>{label}</span>
+        {options[0]?.version && (
+          <span className="smallText"> ({options[0].version})</span>
+        )}
         <svg
           className={styles.chevron}
           viewBox="0 0 16 16"
@@ -124,24 +127,22 @@ export default function VersionDropdown({ label, options, onSelect }: Props) {
         </svg>
       </button>
 
-      {open && (
-        <ul className={styles.menu}>
-          {options.map((option, index) => (
-            <li key={option.href || option.label}>
-              <a
-                ref={index === 0 ? firstItemRef : undefined}
-                href={option.href}
-                onClick={select}
-              >
-                <span>{option.label}</span>
-                {option.version && (
-                  <span className={styles.version}>{option.version}</span>
-                )}
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
+      <ul className={styles.menu} hidden={!open}>
+        {options.map((option, index) => (
+          <li key={option.href || option.label}>
+            <a
+              ref={index === 0 ? firstItemRef : undefined}
+              href={option.href}
+              onClick={select}
+            >
+              <span>{option.label}</span>
+              {option.version && (
+                <span className={styles.version}>{option.version}</span>
+              )}
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }
