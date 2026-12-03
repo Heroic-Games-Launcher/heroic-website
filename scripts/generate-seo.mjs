@@ -7,7 +7,7 @@ const OUT_DIR = process.argv[2] ?? 'out'
 const TRANSLATIONS = 'public/locales/en/translations.json'
 const PAGES = [
   { path: '/', file: 'pages/index.tsx', translations: true },
-  { path: '/downloads', file: 'pages/downloads.tsx' },
+  { path: '/downloads', file: 'pages/downloads.tsx', translations: true },
   { path: '/steamdeck', file: 'pages/steamdeck.tsx', translations: true },
   { path: '/faq', file: 'pages/faq.tsx', translations: true },
   { path: '/donate', file: 'pages/donate.tsx', translations: true },
