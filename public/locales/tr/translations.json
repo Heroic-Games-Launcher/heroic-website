@@ -382,8 +382,7 @@
         "question": "Heroic ile Fortnite'ı Linux'ta oynayabilir miyim?",
         "answers": [
           "Evet, beta olarak. Epic, Fortnite'ta Linux için Easy Anti-Cheat'i etkinleştirdi. Fortnite, Epic'in gereksinimlerini karşılayan sistemlerde Proton aracılığıyla Heroic'te çalışır: Secure Boot (dağıtımınızın anahtarlarıyla), TPM 2.0 ve IOMMU etkin.",
-          "Steam Deck ve SteamOS, Fortnite için henüz desteklenmiyor. Wiki kılavuzuna bakın: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
-          "Epic'in kurulum kılavuzunu izleyin: https://www.easy.ac/support/articles#linux-setup"
+          "Gereksinimler, kurulum ve sorun giderme için Heroic kılavuzuna bakın: https://heroicgameslauncher.com/fortnite-linux"
         ]
       },
       {

@@ -382,8 +382,7 @@
         "question": "HeroicでLinux上でFortniteをプレイできますか？",
         "answers": [
           "はい、ベータ版で可能です。EpicはFortniteでLinux向けのEasy Anti-Cheatを有効にしました。Epicの要件を満たすシステムでは、FortniteはProtonを通じてHeroicで動作します：Secure Boot（ディストリのキーを使用）、TPM 2.0、IOMMUが有効であること。",
-          "Steam DeckとSteamOSはFortniteではまだサポートされていません。wikiのガイドを参照してください：https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
-          "Epicのセットアップガイドに従ってください：https://www.easy.ac/support/articles#linux-setup"
+          "要件、セットアップ、トラブルシューティングについてはHeroicのガイドをご覧ください：https://heroicgameslauncher.com/fortnite-linux"
         ]
       },
       {
