@@ -3,6 +3,7 @@ import React from 'react'
 import { useTranslation } from 'react-i18next'
 import Seo from '../components/Seo'
 import enTranslations from '../public/locales/en/translations.json'
+import styles from '../styles/Faq.module.css'
 
 interface FAQ {
   question: string
@@ -57,9 +58,38 @@ const linkify = (text: string) => {
   return parts
 }
 
+// Stable English slugs so deep links work in every locale, where the visible
+// question is translated but the order is the same.
+const slugify = (question: string) =>
+  question
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+
+const questionIds = (enTranslations.faq.questions as FAQ[]).map((faq) =>
+  slugify(faq.question)
+)
+
 const FAQPage: NextPage = () => {
   const { t } = useTranslation()
   const questions = t('faq.questions', { returnObjects: true }) as FAQ[]
+
+  React.useEffect(() => {
+    const openFromHash = () => {
+      const id = window.location.hash.replace(/^#/, '')
+      if (!id) return
+
+      const element = document.getElementById(id)
+      if (!(element instanceof HTMLDetailsElement)) return
+
+      element.open = true
+      requestAnimationFrame(() => element.scrollIntoView({ block: 'start' }))
+    }
+
+    openFromHash()
+    window.addEventListener('hashchange', openFromHash)
+    return () => window.removeEventListener('hashchange', openFromHash)
+  }, [])
 
   return (
     <>
@@ -72,8 +102,15 @@ const FAQPage: NextPage = () => {
       <div className="container">
         <h1>{t('faq.title')}</h1>
         {Array.isArray(questions) && questions.map((faq, i) => (
-          <details key={i} open={i === 0}>
-            <summary>{faq.question}</summary>
+          <details
+            key={i}
+            id={questionIds[i]}
+            className={styles.item}
+            open={i === 0}
+          >
+            <summary>
+              <h2 className={styles.question}>{faq.question}</h2>
+            </summary>
             <ul>
               {faq.answers.map((answer, j) => (
                 <li key={j}>{linkify(answer)}</li>
