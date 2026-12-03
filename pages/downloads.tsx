@@ -1,37 +1,29 @@
-import { NextPage } from 'next'
+import { GetStaticProps, NextPage } from 'next'
 import React from 'react'
 import { getLatestReleases, ReleaseUrls } from '../lib/github'
+import { cached } from '../lib/cache'
 import styles from '../styles/Home.module.css'
-import Seo from '../components/Seo'
+import Seo, { SITE_URL } from '../components/Seo'
 import DownloadNudge, { useDownloadNudge } from '../components/DownloadNudge'
 import VersionDropdown, { VersionOption } from '../components/VersionDropdown'
 import { useTranslation } from 'react-i18next'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faLinux, faWindows, faApple } from '@fortawesome/free-brands-svg-icons'
 
-const Downloads: NextPage = () => {
+interface DownloadsProps {
+  releases: ReleaseUrls
+}
+
+const Downloads: NextPage<DownloadsProps> = ({ releases }) => {
   const { t } = useTranslation()
   const { show: showNudge, notify, dismiss } = useDownloadNudge()
 
   // Resolved after mount so server and client render the same markup (avoids a
   // hydration mismatch on the <details open> defaults).
   const [userAgent, setUserAgent] = React.useState('')
-  const [releases, setReleases] = React.useState<ReleaseUrls>({
-    Linux: '',
-    LinuxArm: '',
-    Windows: '',
-    WindowsArm: '',
-    Mac: '',
-    MacArm: ''
-  })
 
   React.useEffect(() => {
     setUserAgent(global.window?.navigator?.userAgent || '')
-    const getLatestPackages = async () => {
-      const latests = await getLatestReleases()
-      setReleases(latests)
-    }
-    getLatestPackages()
   }, [])
 
   const isWindows = userAgent.toLowerCase().includes('windows')
@@ -41,6 +33,25 @@ const Downloads: NextPage = () => {
   // Download URLs look like https://github.com/.../releases/download/<tag>/<file>,
   // so the tag is the 8th path segment.
   const versionOf = (url?: string | null) => url?.split('/')[7] ?? ''
+  const stableVersion = versionOf(releases.Linux).replace(/^v/, '')
+
+  const downloadsLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Heroic Games Launcher',
+    applicationCategory: 'GameApplication',
+    operatingSystem: 'Linux, Windows, macOS',
+    url: `${SITE_URL}/downloads`,
+    downloadUrl: `${SITE_URL}/downloads`,
+    image: `${SITE_URL}/og-image.png`,
+    description:
+      'Free and open source launcher for Epic Games, GOG and Amazon Prime Games on Linux, Windows, macOS and the Steam Deck.',
+    license: 'https://www.gnu.org/licenses/gpl-3.0.html',
+    isAccessibleForFree: true,
+    ...(stableVersion ? { softwareVersion: stableVersion } : {}),
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    author: { '@type': 'Organization', name: 'Heroic Games Launcher' }
+  }
 
   // Stable is always the default action; beta joins the menu only when the
   // latest prerelease actually ships an asset for this platform.
@@ -61,6 +72,7 @@ const Downloads: NextPage = () => {
       <Seo
         title="Download Heroic Games Launcher — Linux, Windows & macOS"
         description="Download Heroic Games Launcher for Linux, Windows and macOS. Available as Flatpak, AppImage, Windows installer (x64 and ARM64), and macOS app for Apple Silicon and Intel, in stable and beta builds."
+        jsonLd={downloadsLd}
       />
       <header className="hero" style={{ width: '100%' }}>
         <div className="container">
@@ -256,6 +268,15 @@ const Downloads: NextPage = () => {
       <DownloadNudge show={showNudge} onDismiss={dismiss} />
     </>
   )
+}
+
+export const getStaticProps: GetStaticProps<DownloadsProps> = async () => {
+  const releases = await cached('releases', 60 * 60 * 1000, getLatestReleases)
+
+  return {
+    props: { releases },
+    revalidate: 86400
+  }
 }
 
 export default Downloads
