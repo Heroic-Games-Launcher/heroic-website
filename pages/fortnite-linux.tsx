@@ -17,7 +17,7 @@ const faqs = [
     id: 'does-fortnite-work-on-linux',
     question: 'Does Fortnite work on Linux?',
     answer:
-      "Yes, in beta. Epic enabled Easy Anti-Cheat for Linux, so Fortnite runs in Heroic through Proton when your system meets Epic's requirements: Secure Boot with your distro's keys, TPM 2.0, and IOMMU enabled. Results still vary by distro and hardware."
+      "Yes, in beta. Epic has enabled Easy Anti-Cheat for Linux in Fortnite. Fortnite runs in Heroic through Proton on systems that meet Epic's requirements: Secure Boot (using your distro's keys), TPM 2.0, and IOMMU enabled."
   },
   {
     id: 'what-do-i-need',
