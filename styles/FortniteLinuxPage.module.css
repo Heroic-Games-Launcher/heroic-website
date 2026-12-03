@@ -1,0 +1,41 @@
+.callout {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  padding: 16px 20px;
+  border-inline-start: 4px solid var(--primary, #1a5a8f);
+  border-radius: 8px;
+  background: color-mix(
+    in oklab,
+    var(--primary, #1a5a8f) 8%,
+    var(--card-background-color, #fff)
+  );
+  text-align: start;
+}
+
+.callout p {
+  margin: 0;
+}
+
+.callout p + p {
+  margin-top: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-column-gap: var(--grid-spacing-horizontal);
+  grid-row-gap: var(--grid-spacing-vertical);
+  text-align: left;
+}
+
+@media (max-width: 1023px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

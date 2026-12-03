@@ -8,7 +8,7 @@ export default function FortniteStrip() {
 
   return (
     <div className={`container ${styles.wrapper}`}>
-      <Link href="/faq">
+      <Link href="/fortnite-linux">
         <a className={styles.strip}>
           <span className={styles.label}>{t('home.fortniteStrip.label')}</span>{' '}
           <span className={styles.message}>
