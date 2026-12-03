@@ -17,11 +17,13 @@ on:
     - cron: '0 0 * * *'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  build_and_publish:
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     env:
       G_SPONSORS: ${{ secrets.G_SPONSORS }}
       PATREON_TOKEN: ${{ secrets.PATREON_TOKEN }}
@@ -37,9 +39,31 @@ jobs:
         with:
           node-version: '22'
 
-      - run: pnpm install && pnpm build && pnpm export
+      # Dependencies never see the token: install runs without it.
+      - run: pnpm install
+
+      # The build only reads public release data, hence the read-only token.
+      - run: pnpm build && pnpm export
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: out
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: out
 
       - name: Publish static export to the deploy branch
         run: |
