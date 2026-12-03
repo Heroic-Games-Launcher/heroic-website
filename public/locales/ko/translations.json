@@ -22,6 +22,7 @@
   },
   "home": {
     "heroTitle": "히어로처럼 플레이하라!",
+    "heroHeading": "Linux, Windows, macOS에서 Epic, GOG, Amazon Prime Gaming을 지원하는 Heroic Games Launcher",
     "heroDescription": "<strong>Linux</strong>, <strong>Windows</strong>, <strong>macOS</strong>용 무료 오픈 소스 <strong>Epic</strong>, <strong>GOG</strong>, <strong>Amazon Prime Games</strong> 런처입니다. <strong>SteamDeck</strong>에서도 사용할 수 있습니다!",
     "stats": {
       "downloads": "다운로드",

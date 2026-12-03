@@ -22,6 +22,7 @@
   },
   "home": {
     "heroTitle": "JÁTSSZ HŐSKÉNT!",
+    "heroHeading": "Heroic Games Launcher az Epic, GOG és Amazon Prime Gaming szolgáltatáshoz Linuxon, Windowson és macOS-en",
     "heroDescription": "A Heroic egy ingyenes és nyílt forráskódú <strong>Epic</strong>, <strong>GOG</strong> és <strong>Amazon Prime Games</strong> indító <strong>Linux</strong>, <strong>Windows</strong> és <strong>macOS</strong> rendszerekhez. Elérhető a <strong>SteamDecken</strong> is!",
     "stats": {
       "downloads": "Letöltés",

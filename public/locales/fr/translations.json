@@ -22,6 +22,7 @@
   },
   "home": {
     "heroTitle": "JOUEZ COMME UN HÉROS !",
+    "heroHeading": "Heroic Games Launcher pour Epic, GOG et Amazon Prime Gaming sur Linux, Windows et macOS",
     "heroDescription": "Heroic est un lanceur de jeux gratuit et open source pour <strong>Epic</strong>, <strong>GOG</strong> et <strong>Amazon Prime Games</strong> pour <strong>Linux</strong>, <strong>Windows</strong> et <strong>macOS</strong>. Aussi disponible sur le <strong>SteamDeck</strong> !",
     "stats": {
       "downloads": "Téléchargements",

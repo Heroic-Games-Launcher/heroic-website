@@ -22,6 +22,7 @@
   },
   "home": {
     "heroTitle": "ヒーローのようにプレイせよ！",
+    "heroHeading": "Epic、GOG、Amazon Prime GamingをLinux、Windows、macOSで利用できるHeroic Games Launcher",
     "heroDescription": "Heroicは<strong>Linux</strong>、<strong>Windows</strong>、<strong>macOS</strong>向けの無料でオープンソースの<strong>Epic</strong>、<strong>GOG</strong>、<strong>Amazon Prime Games</strong>ランチャーです。<strong>SteamDeck</strong>でも利用可能です！",
     "stats": {
       "downloads": "ダウンロード",
