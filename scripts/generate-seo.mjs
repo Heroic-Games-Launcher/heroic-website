@@ -3,7 +3,15 @@ import path from 'node:path'
 
 const SITE_URL = 'https://heroicgameslauncher.com'
 const OUT_DIR = process.argv[2] ?? 'out'
-const PAGES = ['/', '/downloads', '/steamdeck', '/faq', '/donate', '/cla']
+const PAGES = [
+  '/',
+  '/downloads',
+  '/steamdeck',
+  '/faq',
+  '/donate',
+  '/cla',
+  '/fortnite-linux'
+]
 const RELEASES_API =
   'https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases'
 

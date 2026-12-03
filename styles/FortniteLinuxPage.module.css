@@ -1,0 +1,17 @@
+.callout {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  padding: 16px 20px;
+  border-inline-start: 3px solid var(--primary, #1a5a8f);
+  border-radius: 8px;
+  background: var(--card-background-color, rgba(26, 90, 143, 0.08));
+  text-align: start;
+}
+
+.callout p {
+  margin: 0;
+}
+
+.callout p + p {
+  margin-top: 8px;
+}
