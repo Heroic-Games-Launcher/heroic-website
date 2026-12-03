@@ -4,7 +4,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "export": "next export",
+    "export": "next export && node scripts/generate-seo.mjs",
     "start": "next start",
     "lint": "next lint",
     "deploy": "./deploy.sh",
