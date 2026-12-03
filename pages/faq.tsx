@@ -24,6 +24,39 @@ const faqLd = {
   }))
 }
 
+const URL_PATTERN = /https?:\/\/[^\s]+/g
+const TRAILING_PUNCTUATION = /[.,;:!?)\]}>。）」】、，]+$/
+
+const linkify = (text: string) => {
+  const parts: React.ReactNode[] = []
+  const pattern = new RegExp(URL_PATTERN)
+  let lastIndex = 0
+  let match
+
+  while ((match = pattern.exec(text)) !== null) {
+    const raw = match[0]
+    const trailing = raw.match(TRAILING_PUNCTUATION)?.[0] ?? ''
+    const href = raw.slice(0, raw.length - trailing.length)
+
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index))
+    }
+
+    parts.push(
+      <a key={parts.length} href={href} target="_blank" rel="noreferrer">
+        {href}
+      </a>
+    )
+
+    if (trailing) parts.push(trailing)
+    lastIndex = match.index + raw.length
+  }
+
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex))
+
+  return parts
+}
+
 const FAQPage: NextPage = () => {
   const { t } = useTranslation()
   const questions = t('faq.questions', { returnObjects: true }) as FAQ[]
@@ -43,19 +76,7 @@ const FAQPage: NextPage = () => {
             <summary>{faq.question}</summary>
             <ul>
               {faq.answers.map((answer, j) => (
-                <li key={j}>
-                  {answer.split(' ').map((word, k) => {
-                    // check if the word is a URL
-                    if (word.startsWith('https://')) {
-                      return (
-                        <a key={k} href={word} target="_blank" rel="noreferrer">
-                          {word}
-                        </a>
-                      )
-                    }
-                    return word + ' '
-                  })}
-                </li>
+                <li key={j}>{linkify(answer)}</li>
               ))}
             </ul>
           </details>
