@@ -17,10 +17,11 @@ const SteamDeck: NextPage<SteamDeckProps> = ({ version }) => {
   const steamdeckLd = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': 'https://heroicgameslauncher.com/#software',
     name: 'Heroic Games Launcher',
     applicationCategory: 'GameApplication',
     operatingSystem: 'Linux',
-    url: `${SITE_URL}/steamdeck`,
+    url: SITE_URL,
     downloadUrl: `${SITE_URL}/downloads`,
     image: `${SITE_URL}/og-image.png`,
     license: 'https://www.gnu.org/licenses/gpl-3.0.html',
