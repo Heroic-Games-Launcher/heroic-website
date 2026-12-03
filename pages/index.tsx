@@ -65,6 +65,7 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
   const softwareLd = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': 'https://heroicgameslauncher.com/#software',
     name: 'Heroic Games Launcher',
     applicationCategory: 'GameApplication',
     operatingSystem: 'Linux, Windows, macOS',
