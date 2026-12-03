@@ -2,6 +2,9 @@ name: Build check on PR
 
 on: pull_request
 
+permissions:
+  contents: read
+
 jobs:
   build:
     if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
@@ -23,4 +26,8 @@ jobs:
 
       # Just validates the PR builds and exports cleanly. This intentionally
       # does not deploy anywhere - there's no preview-channel for now
-      - run: pnpm install && pnpm build && pnpm export
+      - run: pnpm install
+
+      - run: pnpm build && pnpm export
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
