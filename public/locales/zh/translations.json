@@ -23,7 +23,7 @@
   "home": {
     "heroTitle": "像英雄一样玩游戏！",
     "heroHeading": "Heroic Games Launcher：适用于 Linux、Windows 和 macOS 的 Epic、GOG 和 Amazon Prime Gaming 启动器",
-    "heroDescription": "Heroic是一个免费的开源<strong>Epic</strong>、<strong>GOG</strong>和<strong>Amazon Prime Games</strong>启动器，适用于<strong>Linux</strong>、<strong>Windows</strong>和<strong>macOS</strong>。也可在<strong>SteamDeck</strong>上使用！",
+    "heroDescription": "Heroic是一个免费的开源<strong>Epic</strong>、<strong>GOG</strong>和<strong>Amazon Prime Gaming</strong>启动器，适用于<strong>Linux</strong>、<strong>Windows</strong>和<strong>macOS</strong>。也可在<strong>Steam Deck</strong>上使用！",
     "stats": {
       "downloads": "下载量",
       "users": "月活跃用户",
@@ -489,7 +489,7 @@
     ]
   },
   "footer": {
-    "tagline": "免费开源的游戏启动器，支持在 Linux、Windows、macOS 和 Steam Deck 上运行 Epic、GOG 和 Amazon Prime Games 的游戏。",
+    "tagline": "免费开源的游戏启动器，支持在 Linux、Windows、macOS 和 Steam Deck 上运行 Epic、GOG 和 Amazon Prime Gaming 的游戏。",
     "getHeroic": "获取 Heroic",
     "resources": "资源",
     "project": "项目",

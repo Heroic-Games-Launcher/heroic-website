@@ -5,6 +5,7 @@
 
 .tagline {
   margin: 0 0 8px;
+  color: var(--h1-color);
   font-size: clamp(2rem, 8vw, 3rem);
   font-weight: 800;
   line-height: 1.1;
