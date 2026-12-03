@@ -116,10 +116,10 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
           >
             <Trans i18nKey="home.heroDescription" t={t}>
               Heroic is a Free and Open Source <strong>Epic</strong>,{' '}
-              <strong>GOG</strong> and <strong>Amazon Prime Games</strong>{' '}
+              <strong>GOG</strong> and <strong>Amazon Prime Gaming</strong>{' '}
               launcher for <strong>Linux</strong>, <strong>Windows</strong> and{' '}
               <strong>macOS</strong>. Also available on the{' '}
-              <strong>SteamDeck</strong>!
+              <strong>Steam Deck</strong>!
             </Trans>
             <div className={styles.buttonContainer}>
               <DownloadButton releases={releases} />

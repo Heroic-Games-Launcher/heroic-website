@@ -45,7 +45,7 @@ const Downloads: NextPage<DownloadsProps> = ({ releases }) => {
     downloadUrl: `${SITE_URL}/downloads`,
     image: `${SITE_URL}/og-image.png`,
     description:
-      'Free and open source launcher for Epic Games, GOG and Amazon Prime Games on Linux, Windows, macOS and the Steam Deck.',
+      'Free and open source launcher for Epic Games, GOG and Amazon Prime Gaming on Linux, Windows, macOS and the Steam Deck.',
     license: 'https://www.gnu.org/licenses/gpl-3.0.html',
     isAccessibleForFree: true,
     ...(stableVersion ? { softwareVersion: stableVersion } : {}),
