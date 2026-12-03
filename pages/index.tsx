@@ -85,8 +85,8 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
   return (
     <>
       <Seo
-        title="Heroic Games Launcher — Free Epic, GOG & Amazon Games Launcher"
-        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Games. Play your games on Linux, Windows, macOS and the Steam Deck."
+        title="Heroic Games Launcher — Free Epic, GOG & Amazon Prime Gaming"
+        description="Heroic is a free and open source launcher for Epic Games, GOG and Amazon Prime Gaming. Play your games on Linux, Windows and macOS and the Steam Deck."
         jsonLd={[organizationLd, softwareLd]}
       />
       <motion.header
@@ -105,7 +105,8 @@ const Home: NextPage<HomeProps> = ({ releases }) => {
             overflow: 'hidden'
           }}
         >
-          <h1>{t('home.heroTitle')}</h1>
+          <p className={styles.tagline}>{t('home.heroTitle')}</p>
+          <h1 className={styles.heroHeading}>{t('home.heroHeading')}</h1>
           <div
             style={{
               width: '90%',
