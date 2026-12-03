@@ -102,9 +102,14 @@ const FAQPage: NextPage = () => {
       <div className="container">
         <h1>{t('faq.title')}</h1>
         {Array.isArray(questions) && questions.map((faq, i) => (
-          <details key={i} id={questionIds[i]} open={i === 0}>
+          <details
+            key={i}
+            id={questionIds[i]}
+            className={styles.item}
+            open={i === 0}
+          >
             <summary>
-              <h3 className={styles.question}>{faq.question}</h3>
+              <h2 className={styles.question}>{faq.question}</h2>
             </summary>
             <ul>
               {faq.answers.map((answer, j) => (
