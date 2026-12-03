@@ -15,7 +15,7 @@ const UPDATED = '2026-12-03'
 const faqs = [
   {
     id: 'does-fortnite-work-on-linux',
-    question: 'Can I play Fortnite on Linux with Heroic?',
+    question: 'Does Fortnite work on Linux?',
     answer:
       "Yes, in beta. Epic enabled Easy Anti-Cheat for Linux, so Fortnite runs in Heroic through Proton when your system meets Epic's requirements: Secure Boot with your distro's keys, TPM 2.0, and IOMMU enabled. Results still vary by distro and hardware."
   },
@@ -129,9 +129,9 @@ const FortniteLinux: NextPage = () => {
             <article>
               <h3>Distro</h3>
               <p>
-                Ubuntu 26.10 or newer, and Debian (older Ubuntu needs extra GRUB
-                flags; see Epic&apos;s guide). Other distros may work but are
-                not covered.{' '}
+                Epic&apos;s guide covers Bazzite, CachyOS, Fedora, Ubuntu 26.10
+                or newer and Debian (older Ubuntu needs extra GRUB flags). Other
+                distros may work but are not covered.{' '}
                 <a href={EPIC_GUIDE} target="_blank" rel="noreferrer">
                   Epic&apos;s Linux setup guide
                 </a>
