@@ -158,7 +158,7 @@
     "subtitle": "Heroic适用于所有主要操作系统。",
     "supportedOS": "支持的OS版本：",
     "osRequirements": {
-      "linux": "Ubuntu 22.04或更新，OpenSuse Tumbleweed，Fedora 37或更新，Arch Linux和衍生（例如Manjaro、Garuda和EndeavourOS）。Heroic将在大多数其他Linux发行版上运行，但可能需要额外的配置和故障排除。它也在SteamOS上受支持，但下载仅通过Discover软件中心可用。",
+      "linux": "Ubuntu（最新 2 个 LTS 版本）、OpenSuse Tumbleweed、Fedora（最新 2 个版本）、Arch Linux 及衍生版（如 Manjaro、Garuda 和 EndeavourOS）。Heroic 可在大多数其他 Linux 发行版上运行，但可能需要额外的配置和故障排除。SteamOS 也受支持，但只能通过 Discover 软件中心下载。",
       "windows": "Windows 10和11",
       "macos": "macOS 14或更新。"
     },

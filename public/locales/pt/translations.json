@@ -158,7 +158,7 @@
     "subtitle": "Heroic está disponível para todos os principais sistemas operacionais.",
     "supportedOS": "Versões de SO suportadas:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 ou mais recente, OpenSuse Tumbleweed, Fedora 37 ou mais recente, Arch Linux e derivados (como Manjaro, Garuda e EndeavourOS). Heroic funcionará na maioria das outras distros Linux, mas pode exigir configuração e troubleshooting adicionais. Também é suportado no SteamOS, mas o download está disponível apenas através do centro de software Discover.",
+      "linux": "Ubuntu (as 2 versões LTS mais recentes), OpenSuse Tumbleweed, Fedora (as 2 versões mais recentes), Arch Linux e derivados (como Manjaro, Garuda e EndeavourOS). O Heroic funcionará na maioria das outras distros Linux, mas pode exigir configuração e solução de problemas adicionais. Também é suportado no SteamOS, mas o download está disponível apenas pelo centro de software Discover.",
       "windows": "Windows 10 e 11",
       "macos": "macOS 14 ou mais recente."
     },
@@ -482,9 +482,7 @@
       },
       {
         "question": "Heroic é gratuito para usar?",
-        "answers": [
-          "Sim, Heroic é completamente gratuito para usar."
-        ]
+        "answers": ["Sim, Heroic é completamente gratuito para usar."]
       },
       {
         "question": "Há alternativas ao Heroic?",

@@ -158,7 +158,7 @@
     "subtitle": "Heroic bütün ana işletim sistemleri için mevcuttur.",
     "supportedOS": "Desteklenen OS sürümleri:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 ve üstü, OpenSuse Tumbleweed, Fedora 37 ve üstü, Arch Linux ve çeşitleri (örneğin Manjaro, Garuda, ve EndeavourOS). Heroic çoğu linux dağıtımında çalışır, ancak ek kurulum ve sorun giderme gerektirebilir. SteamOSdede mevcuttur, ancak indirmek sadece Discover mağazasında mevcuttur.",
+      "linux": "Ubuntu (en son 2 LTS sürümü), OpenSuse Tumbleweed, Fedora (en son 2 sürüm), Arch Linux ve türevleri (Manjaro, Garuda ve EndeavourOS gibi). Heroic çoğu Linux dağıtımında çalışır, ancak ek kurulum ve sorun giderme gerektirebilir. SteamOS'ta da desteklenir, ancak indirme yalnızca Discover yazılım merkezi üzerinden yapılabilir.",
       "windows": "Windows 10 ve 11",
       "macos": "macOS 14 ve üstü."
     },

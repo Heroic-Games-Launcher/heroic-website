@@ -158,7 +158,7 @@
     "subtitle": "A Heroic elérhető minden fő operációs rendszeren.",
     "supportedOS": "Támogatott OS verziók:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 vagy újabb, OpenSuse Tumbleweed, Fedora 37 vagy újabb, Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
+      "linux": "Ubuntu (a legutóbbi 2 LTS-verzió), OpenSuse Tumbleweed, Fedora (a legutóbbi 2 verzió), Arch Linux és származékai (mint Manjaro, Garuda és EndeavourOS). A Heroic működni fog a legtöbb többi Linux disztribúción, de további beállításokat és hibaelhárítást igényelhet. Támogatott a SteamOS-on is, de a letöltés csak a Discover szoftverközponton keresztül érhető el.",
       "windows": "Windows 10 és 11",
       "macos": "macOS 14 vagy újabb."
     },

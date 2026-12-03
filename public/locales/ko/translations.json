@@ -158,7 +158,7 @@
     "subtitle": "Heroic은 모든 주요 운영 체제에서 사용할 수 있습니다.",
     "supportedOS": "지원되는 OS 버전:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 이상, OpenSuse Tumbleweed, Fedora 37 이상, Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
+      "linux": "Ubuntu(최신 LTS 2개 버전), OpenSuse Tumbleweed, Fedora(최신 2개 버전), Arch Linux 및 파생 (Manjaro, Garuda, EndeavourOS 등). Heroic은 대부분의 다른 Linux 배포판에서 작동하지만 추가 설정과 문제 해결이 필요할 수 있습니다. SteamOS에서도 지원되지만 다운로드는 Discover 소프트웨어 센터를 통해서만 사용할 수 있습니다.",
       "windows": "Windows 10 및 11",
       "macos": "macOS 14 이상."
     },

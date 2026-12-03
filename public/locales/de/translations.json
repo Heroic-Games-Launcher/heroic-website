@@ -158,7 +158,7 @@
     "subtitle": "Heroic ist für alle wichtigen Betriebssysteme verfügbar.",
     "supportedOS": "Unterstützte OS-Versionen:",
     "osRequirements": {
-      "linux": "Ubuntu 22.04 oder neuer, OpenSuse Tumbleweed, Fedora 37 oder neuer, Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
+      "linux": "Ubuntu (die letzten 2 LTS-Versionen), OpenSuse Tumbleweed, Fedora (die letzten 2 Versionen), Arch Linux und Derivate (wie Manjaro, Garuda und EndeavourOS). Heroic funktioniert auf den meisten anderen Linux-Distributionen, erfordert aber möglicherweise zusätzliche Einrichtung und Fehlerbehebung. Es wird auch auf SteamOS unterstützt, aber der Download ist nur über den Discover Software Center verfügbar.",
       "windows": "Windows 10 und 11",
       "macos": "macOS 14 oder neuer."
     },
