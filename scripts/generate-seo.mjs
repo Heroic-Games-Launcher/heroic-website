@@ -1,21 +1,45 @@
+import { execFileSync } from 'node:child_process'
 import { promises as fs } from 'node:fs'
 import path from 'node:path'
 
 const SITE_URL = 'https://heroicgameslauncher.com'
 const OUT_DIR = process.argv[2] ?? 'out'
+const TRANSLATIONS = 'public/locales/en/translations.json'
 const PAGES = [
-  '/',
-  '/downloads',
-  '/steamdeck',
-  '/faq',
-  '/donate',
-  '/cla',
-  '/fortnite-linux'
+  { path: '/', file: 'pages/index.tsx', translations: true },
+  { path: '/downloads', file: 'pages/downloads.tsx', translations: true },
+  { path: '/steamdeck', file: 'pages/steamdeck.tsx', translations: true },
+  { path: '/faq', file: 'pages/faq.tsx', translations: true },
+  { path: '/donate', file: 'pages/donate.tsx', translations: true },
+  { path: '/cla', file: 'pages/cla.tsx' },
+  { path: '/fortnite-linux', file: 'pages/fortnite-linux.tsx' }
 ]
 const RELEASES_API =
   'https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases'
 
 const buildTime = new Date().toISOString()
+
+// Use the last commit date of the page file; CI checks out full history for
+// this. Without git (or in a shallow clone) fall back to the build time.
+const lastModified = (file) => {
+  try {
+    const date = execFileSync(
+      'git',
+      ['log', '-1', '--format=%cI', '--', file],
+      {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore']
+      }
+    ).trim()
+    if (/^\d{4}-\d{2}-\d{2}T/.test(date)) {
+      return date
+    }
+  } catch {
+    // fall through to the build time
+  }
+
+  return buildTime
+}
 
 const getStableVersion = async () => {
   try {
@@ -46,11 +70,22 @@ const getStableVersion = async () => {
   }
 }
 
+// Translation-driven pages also change when the English catalog changes.
+const pageLastModified = ({ file, translations }) => {
+  const pageDate = lastModified(file)
+  if (!translations) {
+    return pageDate
+  }
+
+  const catalogDate = lastModified(TRANSLATIONS)
+  return new Date(catalogDate) > new Date(pageDate) ? catalogDate : pageDate
+}
+
 const sitemap = () => {
   const urls = PAGES.map(
     (page) => `  <url>
-    <loc>${SITE_URL}${page}</loc>
-    <lastmod>${buildTime}</lastmod>
+    <loc>${SITE_URL}${page.path}</loc>
+    <lastmod>${pageLastModified(page)}</lastmod>
   </url>`
   ).join('\n')
 
@@ -75,6 +110,19 @@ ${version}
 - License: GPLv3
 - Platforms: Linux, Windows, macOS, Steam Deck
 - Stores: Epic Games Store, GOG, Amazon Prime Gaming
+
+## Privacy
+
+Heroic keeps your data local. Usage analytics are optional and off by default; when enabled they use Plausible, an open source, privacy-friendly and cookieless service.
+
+Heroic is not affiliated with Epic Games, GOG or Amazon.
+
+## FAQ
+
+Fortnite runs on Linux in beta through Heroic and Proton; Steam Deck and SteamOS are not supported yet.
+
+- Fortnite on Linux: ${SITE_URL}/fortnite-linux
+- All questions: ${SITE_URL}/faq
 
 ## Links
 
