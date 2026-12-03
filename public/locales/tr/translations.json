@@ -262,7 +262,7 @@
       {
         "question": "Heroic nedir?",
         "answers": [
-          "Heroic; Linux, Windows ve macOS için açık kaynaklı ve hafif bir oyun başlatıcısıdır. Epic Games Launcher ve GOG Galaxy’e bir alternatiftir ve gizliliğe odaklanıktır, daha az kaynak kullanır ve Wine, Proton, Crossover, DXVK ve VKD3D gibi çeşitli araçları destekler."
+          "Heroic; Linux, Windows ve macOS için kullanılabilen açık kaynaklı, hafif bir oyun başlatıcısıdır ve Steam Deck'te de harika çalışır. Epic Games Store, GOG, Amazon Prime Gaming ve Zoom Platform'daki (Linux'ta deneysel) oyunları yüklemenizi ve oynamanızı sağlar; gizliliğe, daha az kaynak kullanımına ve Wine, Proton, Crossover, DXVK, VKD3D gibi araçların desteğine odaklanır."
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Heroic, kullanıcı adımı yada şifremi vs. toplar mı?",
         "answers": [
           "Hayır, Heroic gizlilik odaklı bir uygulamadır ve bilgisayarınızdan veya cihazınızdan herhangi bir veri toplamaz. Kullanıcı adınızı, şifrenizi veya başka herhangi bir kişisel bilginizi toplamaz. Resmî Epic Games Store veya GOG web sitesinde giriş yaparsınız ve Heroic yalnızca bu mağazalardaki oyunları listelemek, indirmek ve başlatmak için kullanılan bir belirteci (token) saklar.",
-          "Ayrıca Heroic, uygulamayı kullanımınızla ilgili herhangi bir kullanım veya analiz (analytics) verisi toplamaz. Gizliliğiniz bizim için önemlidir ve verilerinizin güvenliğini sağlamak, izniniz olmadan toplanılmaması veya paylaşılmaması için önlem alırız."
+          "Kullanım istatistikleri isteğe bağlıdır ve varsayılan olarak kapalıdır. Katılmayı seçerseniz Heroic, geliştirmeye yön vermeye yardımcı olan anonim, toplu kullanım verilerini toplamak için açık kaynaklı, gizliliğe saygılı ve çerez kullanmayan bir analiz hizmeti olan Plausible'ı kullanır. Kişisel bilgi yer almaz, istediğiniz zaman devre dışı bırakabilirsiniz ve onayınız olmadan hiçbir şey paylaşılmaz."
         ]
       },
       {
@@ -310,15 +310,19 @@
           "Özel tema desteği",
           "İndirme kuyruğu",
           "GOG ve Epic Games dışındaki oyunları ve uygulamaları ekleme",
+          "Steam oyunları desteği",
+          "itch.io oyunları desteği",
+          "Zoom Platform oyunları desteği (Linux'ta deneysel)",
           "Gelecek için planlanan özellikler şunlardır:",
-          "Diğer mağazalar için destek (Amazon Gaming ve IndieGala gibi)",
-          "GOG oyunlarını online oynama desteği"
+          "EA oyunları için yerel destek",
+          "Battle.net için yerel destek",
+          "Ubisoft oyunları için yerel destek"
         ]
       },
       {
         "question": "Heroic için desteklenen işletim sistemleri nelerdir?",
         "answers": [
-          "Linux: Ubuntu 22.04 ve üstü, OpenSuse Tumbleweed, Fedora 37 ve üstü, Arch Linux ve çeşitleri (örneğin Manjaro, Garuda, ve EndeavourOS). Heroic çoğu linux dağıtımında çalışır, ancak ek kurulum ve sorun giderme gerektirebilir. SteamOSdede mevcuttur, ancak indirmek sadece Discover mağazasında mevcuttur.",
+          "Linux: Ubuntu (en son 2 LTS sürümü), OpenSuse Tumbleweed, Fedora (en son 2 sürüm), Arch Linux ve türevleri (Manjaro, Garuda ve EndeavourOS gibi). Heroic çoğu Linux dağıtımında çalışır, ancak ek kurulum ve sorun giderme gerektirebilir. SteamOS'ta da desteklenir, ancak indirme yalnızca Discover yazılım merkezi üzerinden yapılabilir.",
           "Windows: Windows 10 ve 11",
           "macOS: macOS 14 ve üstü."
         ]

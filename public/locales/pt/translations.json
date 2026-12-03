@@ -272,7 +272,7 @@
       {
         "question": "O que é Heroic?",
         "answers": [
-          "Heroic é um launcher de jogos de código aberto, leve que está disponível para Linux, Windows e macOS. É uma alternativa ao Epic Games Launcher e GOG Galaxy, e se concentra em privacidade, usando menos recursos e suportando uma gama de ferramentas como Wine, Proton, Crossover, DXVK e VKD3D."
+          "O Heroic é um launcher de jogos leve e open source para Linux, Windows e macOS, e também roda muito bem no Steam Deck. Ele permite instalar e jogar games da Epic Games Store, GOG, Amazon Prime Gaming e Zoom Platform (experimental no Linux), e tem foco em privacidade, no uso de menos recursos e no suporte a ferramentas como Wine, Proton, Crossover, DXVK e VKD3D."
         ]
       },
       {
@@ -285,7 +285,7 @@
         "question": "Heroic coleta meus dados, nome de usuário ou senha?",
         "answers": [
           "Não, Heroic é uma aplicação focada em privacidade e não coleta dados do seu computador ou dispositivo. Não coleta seu nome de usuário, senha ou qualquer outra informação pessoal. Você fará login no site oficial do Epic Games Store ou GOG e depois Heroic manterá apenas um token que serve apenas para listar, baixar e executar jogos dessas lojas.",
-          "Além disso, Heroic não coleta dados de uso ou analytics do seu uso da aplicação. Sua privacidade é importante para nós e tomamos medidas para assegurar que seus dados estejam seguros e não sejam coletados ou compartilhados sem seu consentimento."
+          "As estatísticas de uso são opcionais e ficam desativadas por padrão. Se você optar por ativá-las, o Heroic usa o Plausible, um serviço de análise open source, amigável à privacidade e sem cookies, para coletar dados de uso anônimos e agregados que ajudam a orientar o desenvolvimento. Nenhuma informação pessoal é incluída, você pode desativar a qualquer momento e nada é compartilhado sem o seu consentimento."
         ]
       },
       {
@@ -320,15 +320,19 @@
           "Suporte para temas personalizados",
           "Fila de download",
           "Adicionar jogos e aplicações fora de GOG e Epic",
+          "Suporte para jogos da Steam",
+          "Suporte para jogos da itch.io",
+          "Suporte para jogos da Zoom Platform (experimental no Linux)",
           "Recursos planejados para o futuro incluem:",
-          "Suporte para outras lojas (como Amazon Gaming e IndieGala)",
-          "Jogar jogos GOG online"
+          "Suporte nativo para jogos da EA",
+          "Suporte nativo para Battle.net",
+          "Suporte nativo para jogos da Ubisoft"
         ]
       },
       {
         "question": "Quais são os sistemas operacionais suportados para Heroic?",
         "answers": [
-          "Linux: Ubuntu 22.04 ou mais recente, OpenSuse Tumbleweed, Fedora 37 ou mais recente, Arch Linux e derivados (como Manjaro, Garuda e EndeavourOS). Heroic funcionará na maioria das outras distros Linux, mas pode exigir configuração e troubleshooting adicionais. Também é suportado no SteamOS, mas o download está disponível apenas através do centro de software Discover.",
+          "Linux: Ubuntu (as 2 versões LTS mais recentes), OpenSuse Tumbleweed, Fedora (as 2 versões mais recentes), Arch Linux e derivados (como Manjaro, Garuda e EndeavourOS). O Heroic funcionará na maioria das outras distros Linux, mas pode exigir configuração e solução de problemas adicionais. Também é suportado no SteamOS, mas o download está disponível apenas pelo centro de software Discover.",
           "Windows: Windows 10 e 11",
           "macOS: macOS 14 ou mais recente."
         ]

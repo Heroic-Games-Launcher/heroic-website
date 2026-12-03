@@ -262,7 +262,7 @@
       {
         "question": "Heroicとは何ですか？",
         "answers": [
-          "HeroicはLinux、Windows、macOSで利用可能なオープンソースの軽量ゲームランチャーです。Epic Games LauncherとGOG Galaxyの代替で、プライバシー、少ないリソース使用、Wine、Proton、Crossover、DXVK、VKD3Dなどのツールのサポートに焦点を当てています。"
+          "HeroicはLinux、Windows、macOS向けのオープンソースで軽量なゲームランチャーで、Steam Deckでも快適に動作します。Epic Games Store、GOG、Amazon Prime Gaming、Zoom Platform（Linuxでは試験的）のゲームをインストールしてプレイでき、プライバシー、少ないリソースでの動作、Wine、Proton、Crossover、DXVK、VKD3Dなどの各種ツールのサポートを重視しています。"
         ]
       },
       {
@@ -275,7 +275,7 @@
         "question": "Heroicは私のデータを収集しますか、ユーザー名やパスワードを？",
         "answers": [
           "いいえ、Heroicはプライバシーに焦点を当てたアプリケーションで、あなたのコンピュータやデバイスからデータを収集しません。あなたのユーザー名、パスワード、または他の個人情報を収集しません。あなたは公式のEpic Games StoreまたはGOGウェブサイトにログインし、その後Heroicはそれらのストアからゲームをリスト、ダウンロード、起動するためにのみ機能するトークンを保持します。",
-          "さらに、Heroicはあなたのアプリケーション使用からの使用データや分析を収集しません。あなたのプライバシーは私たちにとって重要であり、あなたのデータが安全で、あなたの同意なしに収集または共有されないことを確保するための措置を講じています。"
+          "利用状況の分析は任意で、デフォルトではオフになっています。参加を選ぶと、HeroicはPlausibleを使用します。これはオープンソースでプライバシーに配慮したCookieを使わない分析サービスで、開発の参考になる匿名の集計利用データを収集します。個人情報は含まれず、いつでも無効にでき、同意なしに共有されることはありません。"
         ]
       },
       {
@@ -310,15 +310,19 @@
           "カスタムテーマサポート",
           "ダウンロードキュー",
           "GOGおよびEpic以外のゲームとアプリケーションの追加",
+          "Steamゲームのサポート",
+          "itch.ioゲームのサポート",
+          "Zoom Platformゲームのサポート（Linuxでは試験的）",
           "将来の機能には：",
-          "Amazon GamingやIndieGalaなどの他のストアのサポート",
-          "GOGゲームのオンラインでのプレイ"
+          "EAゲームのネイティブサポート",
+          "Battle.netのネイティブサポート",
+          "Ubisoftゲームのネイティブサポート"
         ]
       },
       {
         "question": "Heroicのサポートされているオペレーティングシステムは何ですか？",
         "answers": [
-          "Linux：Ubuntu 22.04以降、OpenSuse Tumbleweed、Fedora 37以降、Arch Linuxおよび派生（Manjaro、Garuda、EndeavourOSなど）。Heroicはほとんどの他のLinuxディストリビューションで動作しますが、追加の設定とトラブルシューティングが必要になる場合があります。SteamOSでもサポートされていますが、ダウンロードはDiscoverソフトウェアセンター経由でのみ利用可能です。",
+          "Linux：Ubuntu（最新のLTS 2バージョン）、OpenSuse Tumbleweed、Fedora（最新2バージョン）、Arch Linuxおよび派生（Manjaro、Garuda、EndeavourOSなど）。Heroicはほとんどの他のLinuxディストリビューションで動作しますが、追加の設定とトラブルシューティングが必要になる場合があります。SteamOSでもサポートされていますが、ダウンロードはDiscoverソフトウェアセンター経由でのみ利用可能です。",
           "Windows：Windows 10および11",
           "macOS：macOS 14以降。"
         ]
