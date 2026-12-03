@@ -4,12 +4,13 @@ import path from 'node:path'
 
 const SITE_URL = 'https://heroicgameslauncher.com'
 const OUT_DIR = process.argv[2] ?? 'out'
+const TRANSLATIONS = 'public/locales/en/translations.json'
 const PAGES = [
-  { path: '/', file: 'pages/index.tsx' },
+  { path: '/', file: 'pages/index.tsx', translations: true },
   { path: '/downloads', file: 'pages/downloads.tsx' },
-  { path: '/steamdeck', file: 'pages/steamdeck.tsx' },
-  { path: '/faq', file: 'pages/faq.tsx' },
-  { path: '/donate', file: 'pages/donate.tsx' },
+  { path: '/steamdeck', file: 'pages/steamdeck.tsx', translations: true },
+  { path: '/faq', file: 'pages/faq.tsx', translations: true },
+  { path: '/donate', file: 'pages/donate.tsx', translations: true },
   { path: '/cla', file: 'pages/cla.tsx' },
   { path: '/fortnite-linux', file: 'pages/fortnite-linux.tsx' }
 ]
@@ -69,11 +70,22 @@ const getStableVersion = async () => {
   }
 }
 
+// Translation-driven pages also change when the English catalog changes.
+const pageLastModified = ({ file, translations }) => {
+  const pageDate = lastModified(file)
+  if (!translations) {
+    return pageDate
+  }
+
+  const catalogDate = lastModified(TRANSLATIONS)
+  return new Date(catalogDate) > new Date(pageDate) ? catalogDate : pageDate
+}
+
 const sitemap = () => {
   const urls = PAGES.map(
-    ({ path: page, file }) => `  <url>
-    <loc>${SITE_URL}${page}</loc>
-    <lastmod>${lastModified(file)}</lastmod>
+    (page) => `  <url>
+    <loc>${SITE_URL}${page.path}</loc>
+    <lastmod>${pageLastModified(page)}</lastmod>
   </url>`
   ).join('\n')
 
@@ -101,11 +113,13 @@ ${version}
 
 ## Privacy
 
-Heroic keeps your data local. Usage analytics are optional and off by default; when enabled they use Plausible, an open source, cookieless service.
+Heroic keeps your data local. Usage analytics are optional and off by default; when enabled they use Plausible, an open source, privacy-friendly and cookieless service.
 
-Heroic is not affiliated with Epic Games.
+Heroic is not affiliated with Epic Games, GOG or Amazon.
 
 ## FAQ
+
+Fortnite runs on Linux in beta through Heroic and Proton; Steam Deck and SteamOS are not supported yet.
 
 - Fortnite on Linux: ${SITE_URL}/fortnite-linux
 - All questions: ${SITE_URL}/faq
