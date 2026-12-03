@@ -368,8 +368,7 @@
       {
         "question": "Proton nedir ve Heroicle nasıl çalışır?",
         "answers": [
-          "Proton, Valve tarafından geliştirilen ve Linux’ta Windows oyunlarını çalıştırmayı sağlayan bir uyumluluk katmanıdır. Wine tabanlıdır ancak daha fazla oyun için ek yamalar ve iyileştirmeler içerir. Heroic’te Linux’ta Windows oyunlarını çalıştırmak için Proton’u kullanabilirsiniz. Her oyun için kullanılacak Proton sürümünü seçebilir ve Heroic içindeki Wine yöneticisi kısmından özel Proton sürümleri indirebilirsiniz.",
-          "Proton Steam dışı oyunlar için tasarlanmamıştır, bu nedenle sonuçlar oyuna göre değişebilir. Oyun uyumluluğunu ProtonDB sitesinden kontrol edebilirsiniz: https://www.protondb.com"
+          "Proton, Valve tarafından geliştirilen ve Linux’ta Windows oyunlarını çalıştırmayı sağlayan bir uyumluluk katmanıdır. Wine tabanlıdır ancak daha fazla oyun için ek yamalar ve iyileştirmeler içerir. Heroic’te Linux’ta Windows oyunlarını çalıştırmak için Proton’u kullanabilirsiniz. Her oyun için kullanılacak Proton sürümünü seçebilir ve Heroic içindeki Wine yöneticisi kısmından özel Proton sürümleri indirebilirsiniz. Proton Steam dışı oyunlar için tasarlanmamıştır, bu nedenle sonuçlar oyuna göre değişebilir. Oyun uyumluluğunu ProtonDB sitesinden kontrol edebilirsiniz: https://www.protondb.com"
         ]
       },
       {
@@ -383,8 +382,7 @@
         "question": "Heroic ile Fortnite'ı Linux'ta oynayabilir miyim?",
         "answers": [
           "Evet, beta olarak. Epic, Fortnite'ta Linux için Easy Anti-Cheat'i etkinleştirdi. Fortnite, Epic'in gereksinimlerini karşılayan sistemlerde Proton aracılığıyla Heroic'te çalışır: Secure Boot (dağıtımınızın anahtarlarıyla), TPM 2.0 ve IOMMU etkin.",
-          "Steam Deck ve SteamOS, Fortnite için henüz desteklenmiyor. Wiki kılavuzuna bakın: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki/Fortnite-on-Linux",
-          "Epic'in kurulum kılavuzunu izleyin: https://www.easy.ac/support/articles#linux-setup"
+          "Gereksinimler, kurulum ve sorun giderme için Heroic kılavuzuna bakın: https://heroicgameslauncher.com/fortnite-linux"
         ]
       },
       {
