@@ -76,6 +76,7 @@ ${version}
 
 - FAQ: ${SITE_URL}/faq
 - Downloads: ${SITE_URL}/downloads
+- Fortnite on Linux: ${SITE_URL}/fortnite-linux
 - Wiki: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki
 - Discord: https://discord.com/invite/rHJ2uqdquK
 - GitHub: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher

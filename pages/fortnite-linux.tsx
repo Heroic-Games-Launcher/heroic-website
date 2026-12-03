@@ -10,6 +10,7 @@ const WIKI =
 const WIKI_FLATPAK = `${WIKI}#setup`
 const PAGE_URL = `${SITE_URL}/fortnite-linux`
 const PUBLISHED = '2026-12-02'
+const UPDATED = '2026-12-03'
 
 const faqs = [
   {
@@ -49,7 +50,7 @@ const articleLd = {
   description:
     'Step-by-step: play Fortnite on Linux (beta) with Heroic. Epic enabled Easy Anti-Cheat for Linux, but Steam Deck and SteamOS are not supported yet.',
   datePublished: PUBLISHED,
-  dateModified: PUBLISHED,
+  dateModified: UPDATED,
   image: `${SITE_URL}/og-image.png`,
   author: { '@type': 'Organization', name: 'Heroic Games Launcher' },
   publisher: {
@@ -89,13 +90,12 @@ const FortniteLinux: NextPage = () => {
         <div className="container" style={{ textAlign: 'center' }}>
           <h1>Fortnite on Linux (beta)</h1>
           <p style={{ maxWidth: '720px', margin: '0 auto 16px' }}>
-            Epic has enabled Easy Anti-Cheat for Linux in Fortnite. Fortnite
-            runs in Heroic through Proton on systems that meet Epic&apos;s
-            requirements: Secure Boot (using your distro&apos;s keys), TPM 2.0,
-            and IOMMU enabled.
+            Yes — Fortnite runs on Linux in beta through Heroic and Proton on
+            systems that meet Epic&apos;s requirements: Secure Boot with your
+            distro&apos;s keys, kernel lockdown, TPM 2.0 and IOMMU enabled.
           </p>
           <p className="smallText" style={{ margin: '0 auto 32px' }}>
-            Last updated 2 Dec 2026 · Heroic v2.22.4+ · EAC Linux v2 beta
+            Last updated 3 Dec 2026 · Heroic v2.22.4+ · EAC Linux v2 beta
           </p>
 
           <aside className={styles.callout}>
@@ -124,9 +124,9 @@ const FortniteLinux: NextPage = () => {
             <article>
               <h3>Distro</h3>
               <p>
-                Epic&apos;s guide covers Bazzite, CachyOS, Fedora and
-                Debian/Ubuntu 26.10 or newer. Other distros may work but are not
-                covered.{' '}
+                Epic&apos;s guide covers Bazzite, CachyOS, Fedora, Debian and
+                Ubuntu 26.10 or newer (older Ubuntu needs extra GRUB flags).
+                Other distros may work but are not covered.{' '}
                 <a href={EPIC_GUIDE} target="_blank" rel="noreferrer">
                   Epic&apos;s Linux setup guide
                 </a>
@@ -212,7 +212,7 @@ const FortniteLinux: NextPage = () => {
             </thead>
             <tbody>
               <tr>
-                <td>Linux</td>
+                <td>Desktop Linux (x86_64)</td>
                 <td>Steam Deck, SteamOS, Steam Machine, tournaments</td>
               </tr>
             </tbody>
