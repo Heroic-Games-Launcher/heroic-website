@@ -1,6 +1,6 @@
 import { GetStaticProps, NextPage } from 'next'
 import React from 'react'
-import { getLatestReleases, ReleaseUrls } from '../lib/github'
+import { getFreshReleases, getLatestReleases, ReleaseUrls } from '../lib/github'
 import { cached } from '../lib/cache'
 import styles from '../styles/Home.module.css'
 import Seo, { SITE_URL } from '../components/Seo'
@@ -14,7 +14,7 @@ interface DownloadsProps {
   releases: ReleaseUrls
 }
 
-const Downloads: NextPage<DownloadsProps> = ({ releases }) => {
+const Downloads: NextPage<DownloadsProps> = ({ releases: initialReleases }) => {
   const { t } = useTranslation()
   const { show: showNudge, notify, dismiss } = useDownloadNudge()
 
@@ -22,9 +22,31 @@ const Downloads: NextPage<DownloadsProps> = ({ releases }) => {
   // hydration mismatch on the <details open> defaults).
   const [userAgent, setUserAgent] = React.useState('')
 
+  // What the build baked in is only as fresh as the last deploy. Re-check the
+  // API on mount and swap the links when a release landed since, so a new beta
+  // shows up as soon as someone opens the page instead of waiting for a
+  // rebuild. Nothing changes when the API fails or answers with the same tags.
+  const [freshReleases, setFreshReleases] =
+    React.useState<ReleaseUrls | null>(null)
+  const releases = freshReleases ?? initialReleases
+
   React.useEffect(() => {
     setUserAgent(global.window?.navigator?.userAgent || '')
   }, [])
+
+  React.useEffect(() => {
+    let cancelled = false
+
+    getFreshReleases().then((fresh) => {
+      if (cancelled || !fresh) return
+      if (JSON.stringify(fresh) === JSON.stringify(initialReleases)) return
+      setFreshReleases(fresh)
+    })
+
+    return () => {
+      cancelled = true
+    }
+  }, [initialReleases])
 
   const isWindows = userAgent.toLowerCase().includes('windows')
   const isMac = userAgent.toLowerCase().includes('mac')

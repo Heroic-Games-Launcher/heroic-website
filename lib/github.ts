@@ -34,16 +34,35 @@ export interface ReleaseUrls {
 const defaultUrl =
   'https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest'
 
-export const getLatestReleases = async (): Promise<ReleaseUrls> => {
+const fallbackReleases = (): ReleaseUrls => ({
+  Linux: defaultUrl,
+  LinuxArm: defaultUrl,
+  Windows: defaultUrl,
+  WindowsArm: defaultUrl,
+  Mac: defaultUrl,
+  MacArm: defaultUrl
+})
+
+/**
+ * Reads the release list. Returns null when GitHub is unreachable or rate
+ * limited, so callers can tell "nothing newer" apart from "no answer at all".
+ * The token is only passed from build-time code: the browser keeps using the
+ * anonymous 60 req/h per-IP allowance.
+ */
+export const fetchLatestReleases = async (
+  token?: string
+): Promise<ReleaseUrls | null> => {
   try {
-    const token = process.env.GITHUB_TOKEN
-    const data = await fetch(githubApi, {
+    const response = await fetch(githubApi, {
       headers: {
         Accept: 'application/vnd.github+json',
         ...(token ? { Authorization: `Bearer ${token}` } : {})
       }
     })
-    const releases: Release[] = await data.json()
+    if (!response.ok) {
+      throw new Error(`GitHub API responded with ${response.status}`)
+    }
+    const releases: Release[] = await response.json()
 
     // The API returns releases newest-first by creation date, but a beta created
     // before a stable one can be published later, so sort explicitly.
@@ -83,14 +102,29 @@ export const getLatestReleases = async (): Promise<ReleaseUrls> => {
       MacArmBeta: urlFor(beta, 'macOS-arm64.dmg')
     }
   } catch (error) {
-    console.error({ error })
-    return {
-      Linux: defaultUrl,
-      LinuxArm: defaultUrl,
-      Windows: defaultUrl,
-      WindowsArm: defaultUrl,
-      Mac: defaultUrl,
-      MacArm: defaultUrl
-    }
+    // Rate limits and GitHub hiccups are expected, callers handle the null.
+    console.warn({ error })
+    return null
   }
+}
+
+/** Build-time entry point: falls back to the generic releases page. */
+export const getLatestReleases = async (): Promise<ReleaseUrls> =>
+  (await fetchLatestReleases(process.env.GITHUB_TOKEN)) ?? fallbackReleases()
+
+// The downloads page ships URLs baked at build time, so a release published
+// after the last deploy used to stay invisible until the next rebuild. It calls
+// this on mount and swaps in whatever GitHub reports now. Kept in module scope
+// so client-side navigation back to the page does not hit the API again.
+const FRESH_TTL_MS = 5 * 60 * 1000
+let lastFresh: { at: number; urls: ReleaseUrls } | null = null
+
+export const getFreshReleases = async (): Promise<ReleaseUrls | null> => {
+  if (lastFresh && Date.now() - lastFresh.at < FRESH_TTL_MS) {
+    return lastFresh.urls
+  }
+
+  const urls = await fetchLatestReleases()
+  if (urls) lastFresh = { at: Date.now(), urls }
+  return urls
 }
