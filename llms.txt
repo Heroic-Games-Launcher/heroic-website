@@ -1,0 +1,33 @@
+# Heroic Games Launcher
+
+Free and open source game launcher for Epic Games, GOG and Amazon Prime Gaming on Linux, Windows, macOS and the Steam Deck.
+
+- Latest stable version: 2.22.4
+- Price: free
+- License: GPLv3
+- Platforms: Linux, Windows, macOS, Steam Deck
+- Stores: Epic Games Store, GOG, Amazon Prime Gaming
+
+## Privacy
+
+Heroic keeps your data local. Usage analytics are optional and off by default; when enabled they use Plausible, an open source, privacy-friendly and cookieless service.
+
+Heroic is not affiliated with Epic Games, GOG or Amazon.
+
+## FAQ
+
+Fortnite runs on Linux in beta through Heroic and Proton; Steam Deck and SteamOS are not supported yet.
+
+- Fortnite on Linux: https://heroicgameslauncher.com/fortnite-linux
+- All questions: https://heroicgameslauncher.com/faq
+
+## Links
+
+- FAQ: https://heroicgameslauncher.com/faq
+- Downloads: https://heroicgameslauncher.com/downloads
+- Fortnite on Linux: https://heroicgameslauncher.com/fortnite-linux
+- Wiki: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/wiki
+- Discord: https://discord.com/invite/rHJ2uqdquK
+- GitHub: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher
+
+Last updated: 2026-12-12
