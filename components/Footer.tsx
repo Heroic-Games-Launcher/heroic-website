@@ -24,7 +24,7 @@ const social = [
 
 const Footer = () => {
   const { t } = useTranslation()
-  const year = 2026
+  const year = new Date().getFullYear()
 
   return (
     <footer className={styles.footer}>
@@ -73,7 +73,7 @@ const Footer = () => {
 
       <div className={styles.bottom}>
         <small className={styles.copy}>
-          &copy; {year} Heroic Games Launcher · {t('footer.license')}
+          &copy; <span suppressHydrationWarning>{year}</span> Heroic Games Launcher · {t('footer.license')}
         </small>
         <div className={styles.controls}>
           <LanguageSelector />
